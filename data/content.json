@@ -1,0 +1,342 @@
+{
+  "site": {
+    "pageTitle": "Sumedh Navuda — AI & Systems Engineer",
+    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions and M.Tech student in AI & Decision Science at MIT Manipal building language models, embedded hardware, and cross-platform systems.",
+    "name": "Sumedh Navuda",
+    "heroEyebrow": "AI & systems engineer",
+    "tagline": "I build language models from scratch, embedded navigation hardware, and cross-platform systems.",
+    "profileImage": "/assets/portrait.webp",
+    "profileImageAlt": "Blue halftone portrait of Sumedh Navuda",
+    "navProjects": "View work",
+    "navHome": "Home",
+    "contactLabel": "Let’s talk",
+    "currentLabel": "Currently",
+    "currentStudy": "M.Tech in CSE (AI & Decision Science) at MIT Manipal",
+    "currentRole": "Data Science Intern at Niveus Solutions",
+    "skillsTitle": "My toolkit",
+    "skillsSubtitle": "Languages, frameworks and tools I use.",
+    "aboutTitle": "About me",
+    "aboutSubtitle": "Pursuing an M.Tech in CSE (AI & Decision Science) at MIT Manipal while interning in Data Science at Niveus Solutions. I enjoy building systems end-to-end — from OCR corpora and PyTorch Transformers to C++ firmware and networked tools.",
+    "experienceTitle": "Experience",
+    "educationTitle": "Education",
+    "achievementsTitle": "Achievements",
+    "blogsTitle": "Latest writing",
+    "projectsTitle": "Selected work",
+    "projectsSubtitle": "Language models, embedded navigation hardware, cross-platform tools, and ML fairness research.",
+    "projectsEyebrow": "Portfolio",
+    "allProjectsLabel": "All work",
+    "viewDetailsLabel": "View details",
+    "viewAllLabel": "View all",
+    "viewCodeLabel": "View code",
+    "liveDemoLabel": "Live demo",
+    "technologiesLabel": "Technologies used",
+    "verificationLabel": "View verification",
+    "readMoreLabel": "Read article",
+    "courseworkLabel": "Relevant coursework",
+    "keyAchievementsLabel": "Key achievements",
+    "emptyProjectsLabel": "No projects in this category yet.",
+    "footerText": "Designed and built by Sumedh Navuda.",
+    "githubUrl": "https://github.com/sumedhnvda",
+    "linkedinUrl": "https://www.linkedin.com/in/sumedhnavuda/",
+    "twitterUrl": "https://x.com/sumedhnavuda",
+    "resumeUrl": "https://drive.google.com/file/d/1p6rfVlEOkFjqtYqvWFdi5jYt8DhXG9iz/view",
+    "email": "sumedhnavuda@outlook.com",
+    "projectsNavLabel": "Projects",
+    "aboutNavLabel": "About",
+    "writingNavLabel": "Writing",
+    "location": "India",
+    "resumeLabel": "Résumé"
+  },
+  "skills": [
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "Core",
+      "icon": "/assets/python.svg"
+    },
+    {
+      "id": "pytorch",
+      "name": "PyTorch",
+      "category": "Deep learning",
+      "icon": "/assets/pytorch.svg"
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "category": "Backend",
+      "icon": "/assets/fastapi.svg"
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "category": "DevOps",
+      "icon": "/assets/docker.svg"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "Tools",
+      "icon": "/assets/git.svg"
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "category": "Cloud",
+      "icon": "/assets/amazonaws.svg"
+    },
+    {
+      "id": "streamlit",
+      "name": "Streamlit",
+      "category": "Apps",
+      "icon": "/assets/streamlit.svg"
+    }
+  ],
+  "projects": [
+    {
+      "id": "saraswati-v2",
+      "title": "Saraswati v2",
+      "description": "Pretraining a Tulu language model from scratch — from 158 scanned books and language filtering to three Llama-style Transformers running live in the browser.",
+      "image": "/assets/saraswati-ocr.png",
+      "cover": "/assets/saraswati-cover.webp",
+      "technologies": [
+        "PyTorch",
+        "SentencePiece",
+        "ONNX",
+        "scikit-learn",
+        "Tesseract OCR",
+        "FastAPI"
+      ],
+      "category": "Language Models",
+      "githubUrl": "https://github.com/sumedhnvda/saraswati-v2",
+      "demoUrl": "https://tulullm.sumedhnavuda.com",
+      "details": "Tulu is written in the Kannada script and has almost no clean digital text. Saraswati v2 is a reproducible end-to-end pretraining pipeline covering 16,376 OCR’d book pages and Tulu Wikipedia, a two-round Tulu-vs-Kannada language identifier (97.7% held-out accuracy, 99.2% Tulu precision; removed 13 duplicate book scans and hidden Kannada articles), a 16k byte-fallback SentencePiece unigram tokenizer, and three Llama-style Transformers (17M, 34M, and 83M parameters) trained on 3.9M clean Tulu tokens.\n\nAt 34M parameters, v2 base reaches 2.010 bits per character (down from 2.437 for the 311M-parameter v1) with a 99% Tulu generation rate, and runs client-side in the browser via quantized ONNX at tulullm.sumedhnavuda.com."
+    },
+    {
+      "id": "radot",
+      "title": "RADOT",
+      "description": "A dedicated handlebar navigation display for motorcycles — custom C++ renderer on ESP32-S3 paired with an Android companion app over BLE.",
+      "image": "/assets/radot-sim.png",
+      "cover": "/assets/radot-cover.webp",
+      "technologies": [
+        "C++",
+        "ESP32-S3",
+        "Android",
+        "Bluetooth LE",
+        "Computer Graphics",
+        "CAD"
+      ],
+      "category": "Embedded & Hardware",
+      "githubUrl": "",
+      "demoUrl": "",
+      "details": "An active hardware product in development for minimalist motorcycle navigation. Features a portable C++ display renderer targeting round and rectangular ESP32-S3 LCD screens, paired over Bluetooth Low Energy with an Android companion app handling GPS, turn-by-turn routing, and vector map tile packaging.\n\nValidated with a desktop firmware simulator replaying 5,831 simulated frames across both display formats (previewed above), alongside a custom removable 3D-printed handlebar enclosure designed for curved bars. Source code is private."
+    },
+    {
+      "id": "foldway",
+      "title": "Foldway (Laptop Connect)",
+      "description": "Browse, stream, transfer, and back up files between Linux and Android over a private Tailscale network — with a Go connector, React UI, and native Android bridge.",
+      "image": "/assets/foldway-desktop.png",
+      "cover": "/assets/foldway-cover.webp",
+      "technologies": [
+        "Go",
+        "React",
+        "Node.js",
+        "Android (Java)",
+        "Tailscale",
+        "Playwright"
+      ],
+      "category": "Systems & Full-Stack",
+      "githubUrl": "https://github.com/sumedhnvda/laptop-connect",
+      "demoUrl": "https://foldway.sumedhnavuda.com",
+      "details": "Cross-platform file access and backup system for Linux desktops and headless servers. Combines a Node.js file service and React web interface with an embedded Go Tailscale connector and an Android WebView + Java bridge for resumable transfers, media streaming, and scheduled one-way backups.\n\nEnforces six-digit pairing approval, scoped folder permissions, and zero shell exposure, backed by automated unit and Playwright browser test suites."
+    },
+    {
+      "id": "intersectional-fairness-audits",
+      "title": "Intersectional Fairness Audits",
+      "description": "Statistical study showing when hierarchical Bayesian pooling masks small-group disparities and makes intersectional fairness audits falsely reassuring.",
+      "image": "/assets/fairness-figure.png",
+      "cover": "/assets/fairness-cover.webp",
+      "technologies": [
+        "Python",
+        "Bayesian Statistics",
+        "Graphical Models",
+        "NumPy",
+        "SciPy",
+        "Fairness Auditing"
+      ],
+      "category": "ML Research",
+      "githubUrl": "https://github.com/sumedhnvda/ict5143-p8-fairness-audits",
+      "demoUrl": "",
+      "details": "Joint research capstone (with Aldino) across 36 race × sex × disability intersections in US Census ACS PUMS data (138,554 people in California; 98,928 in Texas) using an augmented naive-Bayes graphical model with exact variable elimination.\n\nShowed that 116/116 California and 27/27 Texas pooled validation-time fairness claims failed on held-out test data, and that a design-matched ε-contamination audit with held-out certification improves out-of-sample audit score by ΔJ = +0.279 [0.235, 0.322] over established baselines on fresh Texas worlds."
+    }
+  ],
+  "experience": [
+    {
+      "id": "niveus-solutions",
+      "company": "Niveus Solutions",
+      "role": "Data Science Intern",
+      "period": "2026 – Present",
+      "description": "Working on applied data science, machine learning workflows, and cloud-backed analytics solutions.",
+      "achievements": [
+        "Building and evaluating production-oriented data pipelines and ML experiments",
+        "Collaborating across engineering teams on real-world enterprise analytics use cases"
+      ],
+      "technologies": [
+        "Python",
+        "Machine Learning",
+        "Data Science",
+        "Cloud"
+      ]
+    },
+    {
+      "id": "unloadin",
+      "company": "UNLOADIN",
+      "role": "Intern",
+      "period": "2026",
+      "description": "Worked on a fleet-enabled earthmoving service platform connecting customer booking workflows with driver dispatch and operational tracking.",
+      "achievements": [
+        "Designed end-to-end booking, fleet allocation, and driver workflow architecture",
+        "Integrated conversational WhatsApp AI customer booking with operational tracking"
+      ],
+      "technologies": [
+        "AI Workflows",
+        "Backend Systems",
+        "WhatsApp Automation"
+      ]
+    },
+    {
+      "id": "sangamone",
+      "company": "SangamOne Connected Services Pvt Ltd",
+      "role": "Team Lead & Intern",
+      "period": "2025",
+      "description": "Led the software team building Navatar — a remote telepresence system with doctor, admin, superadmin, and robot client interfaces — while mentoring peers internally and externally.",
+      "achievements": [
+        "Led the Navatar product team from architecture and planning through delivery",
+        "Built real-time telepresence workflows combining Agora video, Firestore state, and booking-conflict detection",
+        "Mentored peers and conducted internal and external technical knowledge-sharing sessions"
+      ],
+      "technologies": [
+        "Team Leadership",
+        "React",
+        "Firestore",
+        "Agora",
+        "Teaching"
+      ]
+    },
+    {
+      "id": "codetroopers",
+      "company": "CodeTroopers Club, SMVITM",
+      "role": "Vice President",
+      "period": "2024 – 2025",
+      "description": "Led the CSE department’s technical club in organizing workshops, tech talks, and hackathons.",
+      "achievements": [
+        "Started Gyan Bit, a recurring series of talks on engineering and AI topics",
+        "Built a project delivery division inside the club to ship software for the college and local community"
+      ],
+      "technologies": [
+        "Leadership",
+        "Event Management",
+        "Public Speaking"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "mit-manipal-mtech",
+      "degree": "M.Tech in CSE (AI & Decision Science)",
+      "institution": "MIT Manipal",
+      "period": "2026 – Present",
+      "gpa": "",
+      "relevantCourses": [
+        "Algorithms, Fairness & Graphical Models",
+        "Natural Language Processing",
+        "Machine Learning & Statistical Decision Making",
+        "Deep Learning"
+      ]
+    },
+    {
+      "id": "smvitm-be",
+      "degree": "B.E. in Computer Science",
+      "institution": "SMVITM Udupi",
+      "period": "2021 – 2025",
+      "gpa": "8.4/10.0",
+      "relevantCourses": [
+        "Operating Systems",
+        "Data Structures and Applications",
+        "Object-Oriented Programming with Java",
+        "Data Visualization with Python",
+        "Analysis & Design of Algorithms",
+        "Database Management Systems",
+        "Computer Networks",
+        "Artificial Intelligence",
+        "Web Technology Lab"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "hackathon-2023",
+      "title": "Placed 3rd in a hackathon",
+      "date": "December 2023",
+      "description": "Built a college management system at our first internal hackathon with Django and collaborative GitHub workflows.",
+      "link": "https://www.linkedin.com/posts/sumedhnavuda_hello-everyone-i-wanted-to-share-my-recent-activity-7166957351902662658-_Lrb/"
+    },
+    {
+      "id": "ideation-2024",
+      "title": "2nd place in Technical Project Ideation",
+      "date": "June 2024",
+      "description": "Built DhronamAI, a study companion that helps students synthesize PDFs, images, and YouTube lectures faster.",
+      "link": "https://www.linkedin.com/posts/sumedhnavuda_excited-to-share-some-fantastic-news-activity-7207210939614396416-oSDD/"
+    },
+    {
+      "id": "best-paper-2024",
+      "title": "Best Paper award at the International Student Symposium under the CISC theme",
+      "date": "December 2024",
+      "description": "Presented research on scalable, efficient cloud-based software development workflows.",
+      "link": "https://www.linkedin.com/posts/sumedhnavuda_github-sumedhnvdacloudcodeeditor-activity-7276410865417863168-Cd5U/"
+    }
+  ],
+  "blogs": [
+    {
+      "id": "git-essentials",
+      "title": "Git Essentials: A Quick Cheat Sheet",
+      "date": "09-06-2025",
+      "description": "A concise Git cheat sheet covering essential commands for everyday developers and beginners getting started with version control.",
+      "url": "https://medium.com/@sumedhnavuda/git-essentials-4b9acd65f858",
+      "readTime": "2 min read",
+      "tags": [
+        "Git",
+        "Version control",
+        "Cheat sheet",
+        "Beginner"
+      ]
+    },
+    {
+      "id": "pydantic-essentials",
+      "title": "Pydantic Essentials: A Quick Cheat Sheet",
+      "date": "16-06-2025",
+      "description": "A concise Pydantic cheat sheet covering field types, validation, and model configuration for FastAPI developers and Pythonistas.",
+      "url": "https://sumedhnavuda.medium.com/pydantic-essentials-62a6eacdc80c",
+      "readTime": "3 min read",
+      "tags": [
+        "Python",
+        "Pydantic",
+        "FastAPI",
+        "Validation"
+      ]
+    },
+    {
+      "id": "fastapi-essentials",
+      "title": "FastAPI Essentials: A Quick Cheat Sheet",
+      "date": "16-06-2025",
+      "description": "A concise FastAPI cheat sheet covering routing, query and path parameters, validation, and response handling.",
+      "url": "https://sumedhnavuda.medium.com/fastapi-essentials-b49a9de8ac2c",
+      "readTime": "3 min read",
+      "tags": [
+        "Python",
+        "FastAPI",
+        "API",
+        "Web development"
+      ]
+    }
+  ]
+}

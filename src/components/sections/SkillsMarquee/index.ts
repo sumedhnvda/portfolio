@@ -1,1 +1,0 @@
-export { SkillsMarquee } from './SkillsMarquee';

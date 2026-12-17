@@ -1,0 +1,15 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/index.mjs": {
+      "includeFiles": "data/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/((?!assets/|vendor/|styles\\.css$|app\\.js$).*)",
+      "destination": "/api/index.mjs"
+    }
+  ]
+}
