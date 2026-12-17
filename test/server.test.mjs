@@ -39,7 +39,7 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, /Interning/);
   assert.match(homeHtml, /Studying/);
   assert.match(homeHtml, /M\.Tech in CSE \(AI &amp; Decision Science\) at MIT Manipal/);
-  assert.match(homeHtml, /Data Science Intern at Niveus Solutions/);
+  assert.match(homeHtml, /Data Science Intern at Niveus Solutions \(part of NTT DATA\)/);
   assert.doesNotMatch(homeHtml, /Embedded &amp; Hardware|C\+\+/);
   assert.match(homeHtml, /Saraswati v2/);
   assert.match(homeHtml, /RADOT/);

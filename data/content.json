@@ -1,10 +1,10 @@
 {
   "site": {
-    "pageTitle": "Sumedh Navuda — Applied & Theoretical AI",
-    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions and M.Tech student in CSE (AI & Decision Science) at MIT Manipal working on applied and theoretical AI, language models, and statistical fairness research.",
+    "pageTitle": "Sumedh Navuda — Data Science & Applied AI",
+    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions (part of NTT DATA) and M.Tech student in CSE (AI & Decision Science) at MIT Manipal working on data science and applied AI.",
     "name": "Sumedh Navuda",
-    "heroEyebrow": "Applied & theoretical AI",
-    "tagline": "Working on applied and theoretical AI — from pretraining low-resource language models to statistical fairness research — plus a few side products I build along the way.",
+    "heroEyebrow": "Data science & applied AI",
+    "tagline": "Focused on data science, applied AI, and AI foundations — building language models, ML workflows, and side projects.",
     "profileImage": "/assets/portrait.webp",
     "profileImageAlt": "Blue halftone portrait of Sumedh Navuda",
     "navProjects": "View work",
@@ -12,17 +12,17 @@
     "contactLabel": "Let’s talk",
     "currentLabel": "Currently",
     "currentStudy": "M.Tech in CSE (AI & Decision Science) at MIT Manipal",
-    "currentRole": "Data Science Intern at Niveus Solutions",
+    "currentRole": "Data Science Intern at Niveus Solutions (part of NTT DATA)",
     "skillsTitle": "My toolkit",
     "skillsSubtitle": "Languages, frameworks and tools I use.",
     "aboutTitle": "About me",
-    "aboutSubtitle": "Pursuing an M.Tech in CSE (AI & Decision Science) at MIT Manipal while interning in Data Science at Niveus Solutions. My core focus is applied and theoretical AI — language modelling, probabilistic models, and rigorous evaluation — alongside personal side products I prototype for fun.",
+    "aboutSubtitle": "Studying M.Tech in CSE (AI & Decision Science) at MIT Manipal and interning in Data Science at Niveus Solutions (part of NTT DATA). My focus is data science, applied AI, and ML foundations — alongside side projects I build along the way.",
     "experienceTitle": "Experience",
     "educationTitle": "Education",
     "achievementsTitle": "Achievements",
     "blogsTitle": "Latest writing",
     "projectsTitle": "Selected work",
-    "projectsSubtitle": "Language models, ML fairness research, and side products I’ve prototyped.",
+    "projectsSubtitle": "Language models, ML projects, and side products I’ve built.",
     "projectsEyebrow": "Portfolio",
     "allProjectsLabel": "All work",
     "viewDetailsLabel": "View details",
@@ -169,10 +169,10 @@
   "experience": [
     {
       "id": "niveus-solutions",
-      "company": "Niveus Solutions",
+      "company": "Niveus Solutions (part of NTT DATA)",
       "role": "Data Science Intern",
       "period": "2026 – Present",
-      "description": "Working on applied data science, machine learning workflows, and cloud-backed analytics solutions.",
+      "description": "Working on data science, applied AI, and cloud-backed analytics workflows.",
       "achievements": [
         "Building and evaluating production-oriented data pipelines and ML experiments",
         "Collaborating across engineering teams on real-world enterprise analytics use cases"
