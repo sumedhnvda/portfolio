@@ -35,8 +35,12 @@ test('public pages and HTMX fragments render', async () => {
   assert.equal(home.status, 200);
   const homeHtml = await home.text();
   assert.match(homeHtml, /Sumedh Navuda/);
+  assert.match(homeHtml, /hero-status/);
+  assert.match(homeHtml, /Interning/);
+  assert.match(homeHtml, /Studying/);
   assert.match(homeHtml, /M\.Tech in CSE \(AI &amp; Decision Science\) at MIT Manipal/);
   assert.match(homeHtml, /Data Science Intern at Niveus Solutions/);
+  assert.doesNotMatch(homeHtml, /Embedded &amp; Hardware|C\+\+/);
   assert.match(homeHtml, /Saraswati v2/);
   assert.match(homeHtml, /RADOT/);
   assert.match(homeHtml, /Foldway \(Laptop Connect\)/);

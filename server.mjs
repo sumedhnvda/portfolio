@@ -218,6 +218,10 @@ function homePage(content) {
           <p class="eyebrow">${icon('asterisk')} ${escapeHtml(site.heroEyebrow)}</p>
           <h1 id="hero-title">${firstName}${lastName.length ? `<br>${lastName.join(' ')}` : ''}<span>.</span></h1>
           <p class="tagline">${escapeHtml(site.tagline)}</p>
+          ${(site.currentRole || site.currentStudy) ? `<div class="hero-status" aria-label="Current role and study">
+            ${site.currentRole ? `<div><span>Interning</span><strong>${escapeHtml(site.currentRole)}</strong></div>` : ''}
+            ${site.currentStudy ? `<div><span>Studying</span><strong>${escapeHtml(site.currentStudy)}</strong></div>` : ''}
+          </div>` : ''}
           <div class="hero-actions">
             <a class="button primary" href="#projects">${escapeHtml(site.navProjects)} ${icon('arrow','down')}</a>
             ${site.resumeUrl ? `<a class="text-link" href="${safeUrl(site.resumeUrl)}" target="_blank" rel="noreferrer">${escapeHtml(site.resumeLabel)} ${icon('external')}</a>` : ''}

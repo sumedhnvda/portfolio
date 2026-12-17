@@ -1,10 +1,10 @@
 {
   "site": {
-    "pageTitle": "Sumedh Navuda — AI & Systems Engineer",
-    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions and M.Tech student in AI & Decision Science at MIT Manipal building language models, embedded hardware, and cross-platform systems.",
+    "pageTitle": "Sumedh Navuda — Applied & Theoretical AI",
+    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions and M.Tech student in CSE (AI & Decision Science) at MIT Manipal working on applied and theoretical AI, language models, and statistical fairness research.",
     "name": "Sumedh Navuda",
-    "heroEyebrow": "AI & systems engineer",
-    "tagline": "I build language models from scratch, embedded navigation hardware, and cross-platform systems.",
+    "heroEyebrow": "Applied & theoretical AI",
+    "tagline": "Working on applied and theoretical AI — from pretraining low-resource language models to statistical fairness research — plus a few side products I build along the way.",
     "profileImage": "/assets/portrait.webp",
     "profileImageAlt": "Blue halftone portrait of Sumedh Navuda",
     "navProjects": "View work",
@@ -16,13 +16,13 @@
     "skillsTitle": "My toolkit",
     "skillsSubtitle": "Languages, frameworks and tools I use.",
     "aboutTitle": "About me",
-    "aboutSubtitle": "Pursuing an M.Tech in CSE (AI & Decision Science) at MIT Manipal while interning in Data Science at Niveus Solutions. I enjoy building systems end-to-end — from OCR corpora and PyTorch Transformers to C++ firmware and networked tools.",
+    "aboutSubtitle": "Pursuing an M.Tech in CSE (AI & Decision Science) at MIT Manipal while interning in Data Science at Niveus Solutions. My core focus is applied and theoretical AI — language modelling, probabilistic models, and rigorous evaluation — alongside personal side products I prototype for fun.",
     "experienceTitle": "Experience",
     "educationTitle": "Education",
     "achievementsTitle": "Achievements",
     "blogsTitle": "Latest writing",
     "projectsTitle": "Selected work",
-    "projectsSubtitle": "Language models, embedded navigation hardware, cross-platform tools, and ML fairness research.",
+    "projectsSubtitle": "Language models, ML fairness research, and side products I’ve prototyped.",
     "projectsEyebrow": "Portfolio",
     "allProjectsLabel": "All work",
     "viewDetailsLabel": "View details",
@@ -114,40 +114,37 @@
     {
       "id": "radot",
       "title": "RADOT",
-      "description": "A dedicated handlebar navigation display for motorcycles — custom C++ renderer on ESP32-S3 paired with an Android companion app over BLE.",
+      "description": "A minimalist motorcycle handlebar navigation display I’m prototyping — a compact screen paired with an Android companion app for distraction-free riding.",
       "image": "/assets/radot-sim.png",
       "cover": "/assets/radot-cover.webp",
       "technologies": [
-        "C++",
+        "Product Prototype",
         "ESP32-S3",
         "Android",
         "Bluetooth LE",
-        "Computer Graphics",
-        "CAD"
+        "3D Printing"
       ],
-      "category": "Embedded & Hardware",
+      "category": "Side Projects",
       "githubUrl": "",
       "demoUrl": "",
-      "details": "An active hardware product in development for minimalist motorcycle navigation. Features a portable C++ display renderer targeting round and rectangular ESP32-S3 LCD screens, paired over Bluetooth Low Energy with an Android companion app handling GPS, turn-by-turn routing, and vector map tile packaging.\n\nValidated with a desktop firmware simulator replaying 5,831 simulated frames across both display formats (previewed above), alongside a custom removable 3D-printed handlebar enclosure designed for curved bars. Source code is private."
+      "details": "A personal hardware product prototype I’m building for distraction-free motorcycle navigation. Pairs a compact handlebar display over Bluetooth LE with an Android companion app that handles GPS, turn-by-turn directions, and route map tiles.\n\nTested through an offline desktop ride simulator across round and rectangular display layouts (previewed above), along with a custom removable 3D-printed handlebar mount. Source code is private."
     },
     {
       "id": "foldway",
       "title": "Foldway (Laptop Connect)",
-      "description": "Browse, stream, transfer, and back up files between Linux and Android over a private Tailscale network — with a Go connector, React UI, and native Android bridge.",
+      "description": "A personal tool to browse, stream, transfer, and back up files between Linux and Android over a private Tailscale network.",
       "image": "/assets/foldway-desktop.png",
       "cover": "/assets/foldway-cover.webp",
       "technologies": [
-        "Go",
         "React",
         "Node.js",
-        "Android (Java)",
-        "Tailscale",
-        "Playwright"
+        "Android",
+        "Tailscale"
       ],
-      "category": "Systems & Full-Stack",
+      "category": "Side Projects",
       "githubUrl": "https://github.com/sumedhnvda/laptop-connect",
       "demoUrl": "https://foldway.sumedhnavuda.com",
-      "details": "Cross-platform file access and backup system for Linux desktops and headless servers. Combines a Node.js file service and React web interface with an embedded Go Tailscale connector and an Android WebView + Java bridge for resumable transfers, media streaming, and scheduled one-way backups.\n\nEnforces six-digit pairing approval, scoped folder permissions, and zero shell exposure, backed by automated unit and Playwright browser test suites."
+      "details": "A side project built to access my Linux desktop files cleanly from Android over a private Tailscale network without third-party cloud storage. Supports file previews, media streaming, resumable transfers, and scheduled one-way backups.\n\nUses six-digit pairing approval, scoped folder permissions, and no shell access, backed by automated browser tests."
     },
     {
       "id": "intersectional-fairness-audits",

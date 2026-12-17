@@ -160,15 +160,42 @@ img { display: block; max-width: 100%; }
   font-size: clamp(18px,1.47vw,25px);
   line-height: 1.47;
   letter-spacing: -.029em;
-  max-width: 23em;
+  max-width: 25em;
   color: #48494b;
   text-wrap: pretty;
+}
+.hero-status {
+  display: grid;
+  gap: 7px;
+  margin-top: clamp(20px, 1.9vw, 28px);
+  padding: 12px 0 12px 16px;
+  border-left: 2px solid var(--blue);
+  max-width: 36em;
+}
+.hero-status div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 3px 12px;
+}
+.hero-status span {
+  font: 500 11.5px/1.4 var(--mono);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--blue);
+  min-width: 82px;
+}
+.hero-status strong {
+  font-size: 15px;
+  font-weight: 540;
+  letter-spacing: -.015em;
+  color: var(--ink);
 }
 .hero-actions {
   display: flex;
   align-items: center;
   gap: clamp(24px,2.35vw,40px);
-  margin-top: clamp(26px,2.4vw,42px);
+  margin-top: clamp(22px,2vw,34px);
 }
 .hero-actions .text-link { position: relative; gap: .48em; }
 .hero-actions .text-link::after {
@@ -199,6 +226,7 @@ img { display: block; max-width: 100%; }
 }
 .portrait {
   mix-blend-mode: multiply;
+  filter: brightness(1.01) contrast(1.02);
   width: 97%;
   height: auto;
   aspect-ratio: 1;
