@@ -46,6 +46,7 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, /BigQuery/);
   assert.match(homeHtml, /Saraswati v2/);
   assert.match(homeHtml, /ChitraWan/);
+  assert.match(homeHtml, /Code0/);
   assert.match(homeHtml, /Conway/);
   assert.match(homeHtml, /RADOT/);
   assert.match(homeHtml, /Foldway \(Laptop Connect\)/);
@@ -84,6 +85,12 @@ test('public pages and HTMX fragments render', async () => {
   const chitraModal = await fetch(`${baseUrl}/partials/project/chitrawan`);
   assert.equal(chitraModal.status, 200);
   assert.match(await chitraModal.text(), /https:\/\/filmmaker\.sumedhnavuda\.com/);
+
+  const code0Modal = await fetch(`${baseUrl}/partials/project/code0`);
+  assert.equal(code0Modal.status, 200);
+  const code0Html = await code0Modal.text();
+  assert.match(code0Html, /https:\/\/code\.sumedhnavuda\.com/);
+  assert.match(code0Html, /https:\/\/github\.com\/sumedhnvda\/cloudcodeeditor/);
 });
 
 test('admin requires authentication and rejects cross-origin login', async () => {
@@ -186,7 +193,7 @@ test('homepage navigation, artwork and local fonts resolve', async () => {
     assert.ok(html.includes(`id="${section}"`));
   }
   const { site, projects } = JSON.parse(await readFile(testContent, 'utf8'));
-  for (const { id, cover, image } of projects.slice(0, 6)) {
+  for (const { id, cover, image } of projects) {
     assert.ok(html.includes(`hx-get="/partials/project/${id}"`));
     assert.ok(html.includes(`src="${cover || image}"`));
     const details = await (await fetch(`${baseUrl}/partials/project/${id}`)).text();

@@ -160,6 +160,25 @@
       "details": "Joint capstone study (with Aldino) across 36 race × sex × disability intersections in US Census ACS PUMS data (138,554 people in California; 98,928 in Texas) using an augmented naive-Bayes graphical model with exact variable elimination.\n\nShowed that 116/116 California and 27/27 Texas pooled validation-time fairness claims failed on held-out test data, and that a design-matched ε-contamination audit with held-out certification improves out-of-sample audit score by ΔJ = +0.279 [0.235, 0.322] over established baselines on fresh Texas worlds."
     },
     {
+      "id": "code0",
+      "title": "Code0",
+      "description": "Zero-backend in-browser polyglot IDE running 7+ languages via WebContainers and WebAssembly, with Remote Linux SSH mode and a BYOK AI coding agent.",
+      "image": "/assets/code0-cover.webp",
+      "cover": "/assets/code0-cover.webp",
+      "technologies": [
+        "WebContainers",
+        "WebAssembly",
+        "BYOK AI Agent",
+        "React",
+        "TypeScript",
+        "Monaco Editor"
+      ],
+      "category": "Applied AI",
+      "githubUrl": "https://github.com/sumedhnvda/cloudcodeeditor",
+      "demoUrl": "https://code.sumedhnavuda.com",
+      "details": "A zero-backend, browser-native AI IDE that runs JavaScript/TypeScript (Node.js via WebContainers), Python 3.12 (Pyodide WASM), SQLite, Ruby, PHP, and Lua directly inside the browser with live preview and an interactive terminal.\n\nAlso supports connecting to your own Linux machine over SSH for full native compilers, and includes a bring-your-own-key multi-provider AI coding agent (OpenAI, Claude, Gemini, OpenRouter, or Ollama) with live model discovery, Agent Mode, and Mentor Mode at code.sumedhnavuda.com."
+    },
+    {
       "id": "conway",
       "title": "Conway",
       "description": "Mirror and control your Android phone from Linux over local Wi-Fi or USB — with screen-off mode, notifications, quick replies, and no cloud server.",
