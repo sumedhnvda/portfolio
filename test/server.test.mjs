@@ -41,7 +41,12 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, /M\.Tech in CSE \(AI &amp; Decision Science\) at MIT Manipal/);
   assert.match(homeHtml, /Data Science Intern at Niveus Solutions \(part of NTT DATA\)/);
   assert.doesNotMatch(homeHtml, /Embedded &amp; Hardware|C\+\+/);
+  assert.match(homeHtml, /Google Cloud \(GCP\)/);
+  assert.match(homeHtml, /Vertex AI &amp; ADK/);
+  assert.match(homeHtml, /BigQuery/);
   assert.match(homeHtml, /Saraswati v2/);
+  assert.match(homeHtml, /ChitraWan/);
+  assert.match(homeHtml, /Conway/);
   assert.match(homeHtml, /RADOT/);
   assert.match(homeHtml, /Foldway \(Laptop Connect\)/);
   assert.match(homeHtml, /Intersectional Fairness Audits/);
@@ -69,6 +74,16 @@ test('public pages and HTMX fragments render', async () => {
   const foldwayModal = await fetch(`${baseUrl}/partials/project/foldway`);
   assert.equal(foldwayModal.status, 200);
   assert.match(await foldwayModal.text(), /https:\/\/foldway\.sumedhnavuda\.com/);
+
+  const conwayModal = await fetch(`${baseUrl}/partials/project/conway`);
+  assert.equal(conwayModal.status, 200);
+  const conwayHtml = await conwayModal.text();
+  assert.match(conwayHtml, /https:\/\/conway\.sumedhnavuda\.com/);
+  assert.match(conwayHtml, /https:\/\/github\.com\/sumedhnvda\/conway/);
+
+  const chitraModal = await fetch(`${baseUrl}/partials/project/chitrawan`);
+  assert.equal(chitraModal.status, 200);
+  assert.match(await chitraModal.text(), /https:\/\/filmmaker\.sumedhnavuda\.com/);
 });
 
 test('admin requires authentication and rejects cross-origin login', async () => {
@@ -171,7 +186,7 @@ test('homepage navigation, artwork and local fonts resolve', async () => {
     assert.ok(html.includes(`id="${section}"`));
   }
   const { site, projects } = JSON.parse(await readFile(testContent, 'utf8'));
-  for (const { id, cover, image } of projects.slice(0, 4)) {
+  for (const { id, cover, image } of projects.slice(0, 6)) {
     assert.ok(html.includes(`hx-get="/partials/project/${id}"`));
     assert.ok(html.includes(`src="${cover || image}"`));
     const details = await (await fetch(`${baseUrl}/partials/project/${id}`)).text();

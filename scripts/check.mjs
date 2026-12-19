@@ -1,5 +1,4 @@
 import { access, copyFile, mkdir, readFile, readdir } from 'node:fs/promises';
-import { constants } from 'node:fs';
 
 const required = [
   'server.mjs',
@@ -12,8 +11,16 @@ const required = [
   'src/public/mark.svg',
   'src/public/portrait.webp',
   'src/public/photo.jpeg',
+  'src/public/googlecloud.svg',
+  'src/public/googlebigquery.svg',
+  'src/public/googlegemini.svg',
+  'src/public/huggingface.svg',
   'src/public/saraswati-cover.webp',
   'src/public/saraswati-ocr.png',
+  'src/public/chitrawan-cover.webp',
+  'src/public/chitrawan-frames.webp',
+  'src/public/conway-cover.webp',
+  'src/public/conway-desktop.png',
   'src/public/radot-cover.webp',
   'src/public/radot-sim.png',
   'src/public/foldway-cover.webp',

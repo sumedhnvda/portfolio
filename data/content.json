@@ -1,10 +1,10 @@
 {
   "site": {
     "pageTitle": "Sumedh Navuda — Data Science & Applied AI",
-    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions (part of NTT DATA) and M.Tech student in CSE (AI & Decision Science) at MIT Manipal working on data science and applied AI.",
+    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions (part of NTT DATA) working with Google Cloud (GCP) and applied AI, and an M.Tech student in CSE (AI & Decision Science) at MIT Manipal.",
     "name": "Sumedh Navuda",
     "heroEyebrow": "Data science & applied AI",
-    "tagline": "Focused on data science, applied AI, and AI foundations — building language models, ML workflows, and side projects.",
+    "tagline": "Focused on data science, applied AI, and GCP — building language models, video generation experiments, and side tools.",
     "profileImage": "/assets/portrait.webp",
     "profileImageAlt": "Blue halftone portrait of Sumedh Navuda",
     "navProjects": "View work",
@@ -14,15 +14,15 @@
     "currentStudy": "M.Tech in CSE (AI & Decision Science) at MIT Manipal",
     "currentRole": "Data Science Intern at Niveus Solutions (part of NTT DATA)",
     "skillsTitle": "My toolkit",
-    "skillsSubtitle": "Languages, frameworks and tools I use.",
+    "skillsSubtitle": "AI, data science, and Google Cloud tools I work with.",
     "aboutTitle": "About me",
-    "aboutSubtitle": "Studying M.Tech in CSE (AI & Decision Science) at MIT Manipal and interning in Data Science at Niveus Solutions (part of NTT DATA). My focus is data science, applied AI, and ML foundations — alongside side projects I build along the way.",
+    "aboutSubtitle": "Studying M.Tech in CSE (AI & Decision Science) at MIT Manipal and interning in Data Science at Niveus Solutions (part of NTT DATA), where much of my work runs on Google Cloud (GCP). Outside of applied AI and ML experiments, I build small Linux and Android tools for my own setup.",
     "experienceTitle": "Experience",
     "educationTitle": "Education",
     "achievementsTitle": "Achievements",
     "blogsTitle": "Latest writing",
     "projectsTitle": "Selected work",
-    "projectsSubtitle": "Language models, ML projects, and side products I’ve built.",
+    "projectsSubtitle": "Language models, video diffusion experiments, ML projects, and side tools I’ve built.",
     "projectsEyebrow": "Portfolio",
     "allProjectsLabel": "All work",
     "viewDetailsLabel": "View details",
@@ -61,6 +61,30 @@
       "icon": "/assets/pytorch.svg"
     },
     {
+      "id": "gcp",
+      "name": "Google Cloud (GCP)",
+      "category": "Cloud",
+      "icon": "/assets/googlecloud.svg"
+    },
+    {
+      "id": "vertex-adk",
+      "name": "Vertex AI & ADK",
+      "category": "Applied & Agentic AI",
+      "icon": "/assets/googlegemini.svg"
+    },
+    {
+      "id": "bigquery",
+      "name": "BigQuery",
+      "category": "Data & Analytics",
+      "icon": "/assets/googlebigquery.svg"
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "category": "Models & Tokenizers",
+      "icon": "/assets/huggingface.svg"
+    },
+    {
       "id": "fastapi",
       "name": "FastAPI",
       "category": "Backend",
@@ -69,26 +93,14 @@
     {
       "id": "docker",
       "name": "Docker",
-      "category": "DevOps",
+      "category": "Containers",
       "icon": "/assets/docker.svg"
     },
     {
       "id": "git",
       "name": "Git",
-      "category": "Tools",
+      "category": "Version control",
       "icon": "/assets/git.svg"
-    },
-    {
-      "id": "aws",
-      "name": "AWS",
-      "category": "Cloud",
-      "icon": "/assets/amazonaws.svg"
-    },
-    {
-      "id": "streamlit",
-      "name": "Streamlit",
-      "category": "Apps",
-      "icon": "/assets/streamlit.svg"
     }
   ],
   "projects": [
@@ -104,7 +116,7 @@
         "ONNX",
         "scikit-learn",
         "Tesseract OCR",
-        "FastAPI"
+        "Hugging Face"
       ],
       "category": "Language Models",
       "githubUrl": "https://github.com/sumedhnvda/saraswati-v2",
@@ -112,22 +124,58 @@
       "details": "Tulu is written in the Kannada script and has almost no clean digital text. Saraswati v2 is a reproducible end-to-end pretraining pipeline covering 16,376 OCR’d book pages and Tulu Wikipedia, a two-round Tulu-vs-Kannada language identifier (97.7% held-out accuracy, 99.2% Tulu precision; removed 13 duplicate book scans and hidden Kannada articles), a 16k byte-fallback SentencePiece unigram tokenizer, and three Llama-style Transformers (17M, 34M, and 83M parameters) trained on 3.9M clean Tulu tokens.\n\nAt 34M parameters, v2 base reaches 2.010 bits per character (down from 2.437 for the 311M-parameter v1) with a 99% Tulu generation rate, and runs client-side in the browser via quantized ONNX at tulullm.sumedhnavuda.com."
     },
     {
-      "id": "radot",
-      "title": "RADOT",
-      "description": "A minimalist motorcycle handlebar navigation display I’m prototyping — a compact screen paired with an Android companion app for distraction-free riding.",
-      "image": "/assets/radot-sim.png",
-      "cover": "/assets/radot-cover.webp",
+      "id": "chitrawan",
+      "title": "ChitraWan",
+      "description": "Learning experiment fine-tuning a Wan 2.1 (1.3B) video diffusion LoRA on curated Indian cinema shots, paired with a multi-shot director pipeline and live A100 studio.",
+      "image": "/assets/chitrawan-frames.webp",
+      "cover": "/assets/chitrawan-cover.webp",
       "technologies": [
-        "Product Prototype",
-        "ESP32-S3",
+        "Wan 2.1 LoRA",
+        "Video Diffusion",
+        "PyTorch",
+        "Modal A100",
+        "FFmpeg"
+      ],
+      "category": "Video Generation",
+      "githubUrl": "",
+      "demoUrl": "https://filmmaker.sumedhnavuda.com",
+      "details": "A hands-on learning experiment to see how video diffusion models work under the hood. Audited 43 local films down to 17 clean HD and 4K Indian movies, built an automated shot-filtering pipeline (rejecting hard cuts, letterbox bars, static shots, and subtitle burns) to extract 139 cut-free clips, and auto-captioned them on a 4 GB laptop GPU.\n\nFine-tuned a Wan 2.1 (1.3B) LoRA on cloud GPUs for under $2 and built a multi-shot director pipeline using reference frames and color matching to hold visual continuity across a sequence, hosted with an interactive walkthrough and live A100 studio at filmmaker.sumedhnavuda.com."
+    },
+    {
+      "id": "intersectional-fairness-audits",
+      "title": "Intersectional Fairness Audits",
+      "description": "Study on when hierarchical Bayesian pooling masks small-group disparities and makes intersectional fairness audits falsely reassuring.",
+      "image": "/assets/fairness-figure.png",
+      "cover": "/assets/fairness-cover.webp",
+      "technologies": [
+        "Python",
+        "Bayesian Statistics",
+        "Graphical Models",
+        "NumPy",
+        "SciPy"
+      ],
+      "category": "ML Research",
+      "githubUrl": "https://github.com/sumedhnvda/ict5143-p8-fairness-audits",
+      "demoUrl": "",
+      "details": "Joint capstone study (with Aldino) across 36 race × sex × disability intersections in US Census ACS PUMS data (138,554 people in California; 98,928 in Texas) using an augmented naive-Bayes graphical model with exact variable elimination.\n\nShowed that 116/116 California and 27/27 Texas pooled validation-time fairness claims failed on held-out test data, and that a design-matched ε-contamination audit with held-out certification improves out-of-sample audit score by ΔJ = +0.279 [0.235, 0.322] over established baselines on fresh Texas worlds."
+    },
+    {
+      "id": "conway",
+      "title": "Conway",
+      "description": "Mirror and control your Android phone from Linux over local Wi-Fi or USB — with screen-off mode, notifications, quick replies, and no cloud server.",
+      "image": "/assets/conway-desktop.png",
+      "cover": "/assets/conway-cover.webp",
+      "technologies": [
+        "Linux",
         "Android",
-        "Bluetooth LE",
-        "3D Printing"
+        "GTK 4",
+        "Python",
+        "scrcpy"
       ],
       "category": "Side Projects",
-      "githubUrl": "",
-      "demoUrl": "",
-      "details": "A personal hardware product prototype I’m building for distraction-free motorcycle navigation. Pairs a compact handlebar display over Bluetooth LE with an Android companion app that handles GPS, turn-by-turn directions, and route map tiles.\n\nTested through an offline desktop ride simulator across round and rectangular display layouts (previewed above), along with a custom removable 3D-printed handlebar mount. Source code is private."
+      "githubUrl": "https://github.com/sumedhnvda/conway",
+      "demoUrl": "https://conway.sumedhnavuda.com",
+      "details": "Built as a simple everyday alternative to iPhone Mirroring for Linux and Android. Pair your phone once over local Wi-Fi or USB and use it directly from a resizable Linux window with your mouse, keyboard, and laptop speakers while the phone screen stays off.\n\nEverything stays on your local network with no account or cloud server, and an optional Android companion adds notifications, quick replies, and call alerts — also letting desktop AI agents see and interact with your phone window."
     },
     {
       "id": "foldway",
@@ -147,23 +195,22 @@
       "details": "A side project built to access my Linux desktop files cleanly from Android over a private Tailscale network without third-party cloud storage. Supports file previews, media streaming, resumable transfers, and scheduled one-way backups.\n\nUses six-digit pairing approval, scoped folder permissions, and no shell access, backed by automated browser tests."
     },
     {
-      "id": "intersectional-fairness-audits",
-      "title": "Intersectional Fairness Audits",
-      "description": "Statistical study showing when hierarchical Bayesian pooling masks small-group disparities and makes intersectional fairness audits falsely reassuring.",
-      "image": "/assets/fairness-figure.png",
-      "cover": "/assets/fairness-cover.webp",
+      "id": "radot",
+      "title": "RADOT",
+      "description": "A minimalist motorcycle handlebar navigation display I’m prototyping — a compact screen paired with an Android companion app for distraction-free riding.",
+      "image": "/assets/radot-sim.png",
+      "cover": "/assets/radot-cover.webp",
       "technologies": [
-        "Python",
-        "Bayesian Statistics",
-        "Graphical Models",
-        "NumPy",
-        "SciPy",
-        "Fairness Auditing"
+        "Product Prototype",
+        "ESP32-S3",
+        "Android",
+        "Bluetooth LE",
+        "3D Printing"
       ],
-      "category": "ML Research",
-      "githubUrl": "https://github.com/sumedhnvda/ict5143-p8-fairness-audits",
+      "category": "Side Projects",
+      "githubUrl": "",
       "demoUrl": "",
-      "details": "Joint research capstone (with Aldino) across 36 race × sex × disability intersections in US Census ACS PUMS data (138,554 people in California; 98,928 in Texas) using an augmented naive-Bayes graphical model with exact variable elimination.\n\nShowed that 116/116 California and 27/27 Texas pooled validation-time fairness claims failed on held-out test data, and that a design-matched ε-contamination audit with held-out certification improves out-of-sample audit score by ΔJ = +0.279 [0.235, 0.322] over established baselines on fresh Texas worlds."
+      "details": "A personal hardware product prototype I’m building for distraction-free motorcycle navigation. Pairs a compact handlebar display over Bluetooth LE with an Android companion app that handles GPS, turn-by-turn directions, and route map tiles.\n\nTested through an offline desktop ride simulator across round and rectangular display layouts (previewed above), along with a custom removable 3D-printed handlebar mount. Source code is private."
     }
   ],
   "experience": [
@@ -172,16 +219,17 @@
       "company": "Niveus Solutions (part of NTT DATA)",
       "role": "Data Science Intern",
       "period": "2026 – Present",
-      "description": "Working on data science, applied AI, and cloud-backed analytics workflows.",
+      "description": "Working on data science, applied AI, and agentic AI workflows on Google Cloud (GCP).",
       "achievements": [
-        "Building and evaluating production-oriented data pipelines and ML experiments",
-        "Collaborating across engineering teams on real-world enterprise analytics use cases"
+        "Building and evaluating applied AI and agentic workflows on Google Cloud (GCP), Vertex AI, and Google ADK",
+        "Designing automated agent evaluation flows and data pipelines across cloud analytics projects"
       ],
       "technologies": [
-        "Python",
-        "Machine Learning",
-        "Data Science",
-        "Cloud"
+        "Google Cloud (GCP)",
+        "Vertex AI",
+        "Google ADK",
+        "BigQuery",
+        "Python"
       ]
     },
     {

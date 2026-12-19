@@ -244,7 +244,7 @@ function homePage(content) {
         <h2>${escapeHtml(site.projectsTitle)}<span>.</span></h2>
         <a class="text-link" href="/projects">${escapeHtml(site.allProjectsLabel)} ${icon('arrow')}</a>
       </div>
-      ${projectGrid(projects.slice(0, 4), site)}
+      ${projectGrid(projects.slice(0, 6), site)}
     </section>
     ${aboutSection(content)}
     ${skillsSection(site, skills)}
