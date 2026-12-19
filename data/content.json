@@ -179,6 +179,42 @@
       "details": "A zero-backend, browser-native AI IDE that runs JavaScript/TypeScript (Node.js via WebContainers), Python 3.12 (Pyodide WASM), SQLite, Ruby, PHP, and Lua directly inside the browser with live preview and an interactive terminal.\n\nAlso supports connecting to your own Linux machine over SSH for full native compilers, and includes a bring-your-own-key multi-provider AI coding agent (OpenAI, Claude, Gemini, OpenRouter, or Ollama) with live model discovery, Agent Mode, and Mentor Mode at code.sumedhnavuda.com."
     },
     {
+      "id": "vinci",
+      "title": "VINCI",
+      "description": "Hackathon AI image colorization platform rebuilt to run custom fused PyTorch autoencoders directly in the browser via ONNX Runtime WASM, with color palette analysis and editing tools.",
+      "image": "/assets/vinci-cover.webp",
+      "cover": "/assets/vinci-cover.webp",
+      "technologies": [
+        "PyTorch",
+        "ONNX Runtime Web",
+        "CIE Lab",
+        "FastAPI",
+        "React"
+      ],
+      "category": "Applied AI",
+      "githubUrl": "https://github.com/sumedhnvda/Hackmitton-Mysore",
+      "demoUrl": "https://vinci-colorizer.vercel.app",
+      "details": "Originally built for the Hackmitton 2.0 Mysore hackathon and later optimized into a fast browser-native web app. Exports two Conv+BN-fused PyTorch autoencoder checkpoints (50-epoch standard and 296-epoch refined, 3.68 MB each) to ONNX running client-side via WASM SIMD with zero external backend required.\n\nPreserves full-resolution L* luminance in CIE Lab space to keep output images sharp, and pairs AI colorization with 5-color palette analysis, sRGB scoring, tone curves, 2×/4×/8× enhancement, and interactive before/after comparison."
+    },
+    {
+      "id": "cropic",
+      "title": "Cropic",
+      "description": "Smart farming assistant built at the GM University Hackathon — 6-month ML price forecasting across 23 crops, BYOK Gemini crop & soil guidance, and local farmer community rooms.",
+      "image": "/assets/cropic-cover.webp",
+      "cover": "/assets/cropic-cover.webp",
+      "technologies": [
+        "FastAPI",
+        "React",
+        "Gemini (BYOK)",
+        "scikit-learn",
+        "MongoDB Atlas"
+      ],
+      "category": "Applied AI",
+      "githubUrl": "https://github.com/sumedhnvda/GM-uni",
+      "demoUrl": "https://cropic.sumedhnavuda.com",
+      "details": "Built for the GM University Hackathon to help Indian farmers combine crop market forecasts with practical agricultural guidance. Serves 6-month ML price predictions across 23 crops alongside weather insights, BYOK Gemini crop analysis and AI assistant chats, and city/district farmer community rooms with AI moderation.\n\nDeployed across Vercel serverless FastAPI and React with MongoDB Atlas persistence at cropic.sumedhnavuda.com."
+    },
+    {
       "id": "conway",
       "title": "Conway",
       "description": "Mirror and control your Android phone from Linux over local Wi-Fi or USB — with screen-off mode, notifications, quick replies, and no cloud server.",

@@ -20,6 +20,8 @@ const required = [
   'src/public/chitrawan-cover.webp',
   'src/public/chitrawan-frames.webp',
   'src/public/code0-cover.webp',
+  'src/public/vinci-cover.webp',
+  'src/public/cropic-cover.webp',
   'src/public/conway-cover.webp',
   'src/public/conway-desktop.png',
   'src/public/radot-cover.webp',

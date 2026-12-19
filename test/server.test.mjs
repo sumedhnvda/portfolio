@@ -47,6 +47,8 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, /Saraswati v2/);
   assert.match(homeHtml, /ChitraWan/);
   assert.match(homeHtml, /Code0/);
+  assert.match(homeHtml, /VINCI/);
+  assert.match(homeHtml, /Cropic/);
   assert.match(homeHtml, /Conway/);
   assert.match(homeHtml, /RADOT/);
   assert.match(homeHtml, /Foldway \(Laptop Connect\)/);
@@ -91,6 +93,18 @@ test('public pages and HTMX fragments render', async () => {
   const code0Html = await code0Modal.text();
   assert.match(code0Html, /https:\/\/code\.sumedhnavuda\.com/);
   assert.match(code0Html, /https:\/\/github\.com\/sumedhnvda\/cloudcodeeditor/);
+
+  const vinciModal = await fetch(`${baseUrl}/partials/project/vinci`);
+  assert.equal(vinciModal.status, 200);
+  const vinciHtml = await vinciModal.text();
+  assert.match(vinciHtml, /https:\/\/vinci-colorizer\.vercel\.app/);
+  assert.match(vinciHtml, /https:\/\/github\.com\/sumedhnvda\/Hackmitton-Mysore/);
+
+  const cropicModal = await fetch(`${baseUrl}/partials/project/cropic`);
+  assert.equal(cropicModal.status, 200);
+  const cropicHtml = await cropicModal.text();
+  assert.match(cropicHtml, /https:\/\/cropic\.sumedhnavuda\.com/);
+  assert.match(cropicHtml, /https:\/\/github\.com\/sumedhnvda\/GM-uni/);
 });
 
 test('admin requires authentication and rejects cross-origin login', async () => {
