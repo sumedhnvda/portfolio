@@ -52,7 +52,7 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, /https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007/);
   assert.match(homeHtml, /Saraswati v2/);
   assert.match(homeHtml, /ML, DL, NLP &amp; CV Projects/);
-  assert.match(homeHtml, /<a class="project-open" href="https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007"/);
+  assert.match(homeHtml, /hx-get="\/partials\/project\/ml-nlp-vision-vault"/);
   assert.match(homeHtml, /Vault/);
   assert.match(homeHtml, /ChitraWan/);
   assert.match(homeHtml, /Interview Baba/);
@@ -87,6 +87,12 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(radotHtml, /<dialog class="modal"/);
   assert.match(radotHtml, /Waveshare ESP32-S3/);
   assert.doesNotMatch(radotHtml, /prototype|github\.com/i);
+
+  const mlVaultModal = await fetch(`${baseUrl}/partials/project/ml-nlp-vision-vault`);
+  assert.equal(mlVaultModal.status, 200);
+  const mlVaultHtml = await mlVaultModal.text();
+  assert.match(mlVaultHtml, /<dialog class="modal"/);
+  assert.match(mlVaultHtml, /https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007/);
 
   const vaultModal = await fetch(`${baseUrl}/partials/project/vault`);
   assert.equal(vaultModal.status, 200);

@@ -15,6 +15,9 @@ dist-ssr
 .env.*
 !.env.example
 
+# Personal resume files (keep phone number out of public repo)
+resume/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

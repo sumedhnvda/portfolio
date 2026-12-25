@@ -140,8 +140,8 @@
       "category": "Applied AI",
       "githubUrl": "",
       "demoUrl": "https://vault.sumedhnavuda.com/@sumedhnavuda007",
-      "directUrl": "https://vault.sumedhnavuda.com/@sumedhnavuda007",
-      "details": "Explore and run my machine learning, deep learning, natural language processing, and computer vision projects interactively on Vault."
+      "demoLabel": "Open my Vault",
+      "details": "A live interactive library of my machine learning, deep learning, natural language processing, and computer vision projects hosted on Vault.\n\nEach project lets you adjust parameters, upload images or inputs, inspect outputs in real time, and read the underlying Python code and notebooks directly in the browser at vault.sumedhnavuda.com/@sumedhnavuda007."
     },
     {
       "id": "vault",
