@@ -285,30 +285,6 @@ img { display: block; max-width: 100%; }
 .heading { margin-bottom: clamp(34px,3.8vw,66px); }
 .projects-intro h1, .not-found h1 { margin: 22px 0; font-size: clamp(58px, 8vw, 130px); }
 .projects-page .tagline { max-width: 28em; }
-.projects-page .vault-banner { margin: 36px 0 0; }
-.vault-banner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px 32px;
-  padding: 22px 24px;
-  margin-bottom: clamp(32px, 3.4vw, 52px);
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  border-left: 2px solid var(--blue);
-  background: color-mix(in srgb, var(--blue-soft) 36%, var(--paper));
-}
-.vault-banner > div { display: grid; gap: 4px; }
-.vault-banner strong {
-  font-size: clamp(19px, 1.55vw, 24px);
-  letter-spacing: -.03em;
-  line-height: 1.2;
-}
-.vault-banner-copy { color: var(--muted); font-size: 15px; max-width: 62ch; }
-.vault-banner .text-link { flex-shrink: 0; color: var(--blue); }
-.vault-banner:hover { border-top-color: var(--blue); border-bottom-color: var(--blue); }
-.vault-banner:hover strong { color: var(--blue); }
-.vault-banner:hover .icon { transform: translate(2px,-2px); }
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 44px 0 28px; }
 .filter {
   border: 1px solid var(--line);
@@ -639,7 +615,6 @@ footer .socials a:hover, footer a:not(.contact-title):hover { color: white; text
   .project-copy .icon { width: 22px; height: 22px; }
   .filter { padding: 9px 12px; font-size: 13px; }
   .filters { margin-top: 32px; }
-  .vault-banner { flex-direction: column; align-items: flex-start; gap: 14px; padding: 18px 16px; }
   .bio { margin: 20px 0 30px; }
   .about { padding-bottom: 38px; }
   .about-links button { padding-block: 20px; }

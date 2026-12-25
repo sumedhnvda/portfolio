@@ -46,7 +46,9 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, /Gemini &amp; Agentic AI/);
   assert.match(homeHtml, /Google Cloud/);
   assert.match(homeHtml, /BigQuery/);
-  assert.match(homeHtml, /vault-banner/);
+  assert.doesNotMatch(homeHtml, /vault-banner/);
+  assert.doesNotMatch(homeHtml, /Résumé/);
+  assert.match(homeHtml, />Resume /);
   assert.match(homeHtml, /https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007/);
   assert.match(homeHtml, /Saraswati v2/);
   assert.match(homeHtml, /Vault/);

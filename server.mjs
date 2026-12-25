@@ -69,7 +69,7 @@ const siteFields = [
   ['heroEyebrow', 'Hero eyebrow'], ['tagline', 'Hero tagline'], ['profileImage', 'Profile image URL'], ['profileImageAlt', 'Profile image alt text'],
   ['navProjects', 'Projects navigation label'], ['navHome', 'Home navigation label'],
   ['projectsNavLabel', 'Projects menu label'], ['aboutNavLabel', 'About menu label'], ['writingNavLabel', 'Writing menu label'],
-  ['resumeLabel', 'Résumé label'], ['location', 'Location'], ['contactLabel', 'Contact link label'],
+  ['resumeLabel', 'Resume label'], ['location', 'Location'], ['contactLabel', 'Contact link label'],
   ['currentLabel', 'Current status label'], ['currentStudy', 'Current education'], ['currentRole', 'Current role'],
   ['skillsTitle', 'Skills heading'], ['skillsSubtitle', 'Skills subheading'],
   ['aboutTitle', 'About heading'], ['aboutSubtitle', 'About subheading'],
@@ -83,9 +83,7 @@ const siteFields = [
   ['courseworkLabel', 'Coursework label'], ['keyAchievementsLabel', 'Key achievements label'],
   ['emptyProjectsLabel', 'Empty projects message'], ['footerText', 'Footer text'],
   ['githubUrl', 'GitHub URL'], ['linkedinUrl', 'LinkedIn URL'], ['twitterUrl', 'X / Twitter URL'],
-  ['vaultUrl', 'Vault profile URL'], ['vaultEyebrow', 'Vault callout label'],
-  ['vaultHeading', 'Vault callout heading'], ['vaultDescription', 'Vault callout description'],
-  ['vaultCtaLabel', 'Vault callout button label'],
+  ['vaultUrl', 'Vault profile URL'],
   ['resumeUrl', 'Resume URL'], ['email', 'Email address']
 ];
 
@@ -212,18 +210,6 @@ function footer(site) {
   </div></footer>`;
 }
 
-function vaultBanner(site) {
-  if (!site.vaultUrl) return '';
-  return `<a class="vault-banner" href="${safeUrl(site.vaultUrl)}" target="_blank" rel="noreferrer">
-    <div>
-      <span class="project-category">${escapeHtml(site.vaultEyebrow || 'ML · DL · NLP · CV library')}</span>
-      <strong>${escapeHtml(site.vaultHeading || 'Explore my live ML & AI demos on Vault')}</strong>
-      ${site.vaultDescription ? `<span class="vault-banner-copy">${escapeHtml(site.vaultDescription)}</span>` : ''}
-    </div>
-    <span class="text-link">${escapeHtml(site.vaultCtaLabel || 'Open Vault profile')} ${icon('external')}</span>
-  </a>`;
-}
-
 function homePage(content) {
   const { site, projects, skills, blogs } = content;
   const [firstName, ...lastName] = site.name.trim().split(/\s+/).map(escapeHtml);
@@ -260,7 +246,6 @@ function homePage(content) {
         <h2>${escapeHtml(site.projectsTitle)}<span>.</span></h2>
         <a class="text-link" href="/projects">${escapeHtml(site.allProjectsLabel)} ${icon('arrow')}</a>
       </div>
-      ${vaultBanner(site)}
       ${projectGrid(projects, site)}
     </section>
     ${aboutSection(content)}
@@ -356,7 +341,6 @@ function projectsPage({site, projects}, selectedCategory = 'all') {
       <h1>${escapeHtml(site.projectsTitle)}<span>.</span></h1>
       <p class="tagline">${escapeHtml(site.projectsSubtitle)}</p>
     </div>
-    ${vaultBanner(site)}
     <div class="filters" role="group" aria-label="Filter projects">
       ${filter('all', site.allProjectsLabel)}${categories.map((category) => filter(category, categoryLabel(category))).join('')}
     </div>
