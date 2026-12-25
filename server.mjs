@@ -20,7 +20,8 @@ const collectionSchemas = {
       ['description', 'Short description', 'textarea', true], ['details', 'Full details', 'textarea', true],
       ['image', 'Project image', 'image'], ['cover', 'Optional cover image URL or /assets path', 'urltext'], ['category', 'Category', 'text', true],
       ['technologies', 'Technologies (one per line)', 'list'], ['githubUrl', 'GitHub URL', 'urltext'],
-      ['demoUrl', 'Demo URL', 'urltext']
+      ['demoUrl', 'Demo URL', 'urltext'], ['demoLabel', 'Optional demo button label', 'text'],
+      ['secondaryUrl', 'Optional secondary URL', 'urltext'], ['secondaryLabel', 'Optional secondary button label', 'text']
     ]
   },
   experience: {
@@ -82,6 +83,9 @@ const siteFields = [
   ['courseworkLabel', 'Coursework label'], ['keyAchievementsLabel', 'Key achievements label'],
   ['emptyProjectsLabel', 'Empty projects message'], ['footerText', 'Footer text'],
   ['githubUrl', 'GitHub URL'], ['linkedinUrl', 'LinkedIn URL'], ['twitterUrl', 'X / Twitter URL'],
+  ['vaultUrl', 'Vault profile URL'], ['vaultEyebrow', 'Vault callout label'],
+  ['vaultHeading', 'Vault callout heading'], ['vaultDescription', 'Vault callout description'],
+  ['vaultCtaLabel', 'Vault callout button label'],
   ['resumeUrl', 'Resume URL'], ['email', 'Email address']
 ];
 
@@ -192,7 +196,7 @@ function navbar(site, page) {
 }
 
 function socialLinks(site) {
-  return `<div class="socials">${[[site.githubUrl, 'GitHub'], [site.linkedinUrl, 'LinkedIn'], [site.twitterUrl, 'X']]
+  return `<div class="socials">${[[site.githubUrl, 'GitHub'], [site.linkedinUrl, 'LinkedIn'], [site.twitterUrl, 'X'], [site.vaultUrl, 'Vault']]
     .filter(([url]) => url)
     .map(([url, label]) => `<a href="${safeUrl(url)}" target="_blank" rel="noreferrer">${label} ${icon('external')}</a>`).join('')}</div>`;
 }
@@ -206,6 +210,18 @@ function footer(site) {
     </div>
     <div class="footer-end"><span>${escapeHtml(site.footerText)}</span><a href="#top">Back to top ${icon('arrow','up')}</a></div>
   </div></footer>`;
+}
+
+function vaultBanner(site) {
+  if (!site.vaultUrl) return '';
+  return `<a class="vault-banner" href="${safeUrl(site.vaultUrl)}" target="_blank" rel="noreferrer">
+    <div>
+      <span class="project-category">${escapeHtml(site.vaultEyebrow || 'ML · DL · NLP · CV library')}</span>
+      <strong>${escapeHtml(site.vaultHeading || 'Explore my live ML & AI demos on Vault')}</strong>
+      ${site.vaultDescription ? `<span class="vault-banner-copy">${escapeHtml(site.vaultDescription)}</span>` : ''}
+    </div>
+    <span class="text-link">${escapeHtml(site.vaultCtaLabel || 'Open Vault profile')} ${icon('external')}</span>
+  </a>`;
 }
 
 function homePage(content) {
@@ -244,6 +260,7 @@ function homePage(content) {
         <h2>${escapeHtml(site.projectsTitle)}<span>.</span></h2>
         <a class="text-link" href="/projects">${escapeHtml(site.allProjectsLabel)} ${icon('arrow')}</a>
       </div>
+      ${vaultBanner(site)}
       ${projectGrid(projects, site)}
     </section>
     ${aboutSection(content)}
@@ -339,6 +356,7 @@ function projectsPage({site, projects}, selectedCategory = 'all') {
       <h1>${escapeHtml(site.projectsTitle)}<span>.</span></h1>
       <p class="tagline">${escapeHtml(site.projectsSubtitle)}</p>
     </div>
+    ${vaultBanner(site)}
     <div class="filters" role="group" aria-label="Filter projects">
       ${filter('all', site.allProjectsLabel)}${categories.map((category) => filter(category, categoryLabel(category))).join('')}
     </div>
@@ -357,7 +375,8 @@ function modal(title, body) {
 
 function projectModal(project, site) {
   const actions = [
-    project.demoUrl ? `<a class="button" href="${safeUrl(project.demoUrl)}" target="_blank" rel="noreferrer">${escapeHtml(site.liveDemoLabel)} ${icon('arrow')}</a>` : '',
+    project.demoUrl ? `<a class="button" href="${safeUrl(project.demoUrl)}" target="_blank" rel="noreferrer">${escapeHtml(project.demoLabel || site.liveDemoLabel)} ${icon('arrow')}</a>` : '',
+    project.secondaryUrl ? `<a class="button button-quiet" href="${safeUrl(project.secondaryUrl)}" target="_blank" rel="noreferrer">${escapeHtml(project.secondaryLabel || 'Explore more')} ${icon('arrow')}</a>` : '',
     project.githubUrl ? `<a class="button button-quiet" href="${safeUrl(project.githubUrl)}" target="_blank" rel="noreferrer">${escapeHtml(site.viewCodeLabel)} ${icon('arrow')}</a>` : ''
   ].filter(Boolean).join('');
   return modal(project.title, `<img class="modal-project-image" src="${safeUrl(project.image)}" alt=""><p class="modal-lead">${escapeHtml(project.details)}</p><h3>${escapeHtml(site.technologiesLabel)}</h3>${tags(project.technologies)}${actions ? `<div class="modal-actions">${actions}</div>` : ''}`);

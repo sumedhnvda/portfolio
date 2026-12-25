@@ -41,11 +41,17 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, /M\.Tech in CSE \(AI &amp; Decision Science\) at MIT Manipal/);
   assert.match(homeHtml, /Data Science Intern at Niveus Solutions \(part of NTT DATA\)/);
   assert.doesNotMatch(homeHtml, /Embedded &amp; Hardware|C\+\+/);
-  assert.match(homeHtml, /Google Cloud \(GCP\)/);
-  assert.match(homeHtml, /Vertex AI &amp; ADK/);
+  assert.doesNotMatch(homeHtml, /Outside of applied AI/);
+  assert.match(homeHtml, /Gemini and Agentic AI on Google Cloud/);
+  assert.match(homeHtml, /Gemini &amp; Agentic AI/);
+  assert.match(homeHtml, /Google Cloud/);
   assert.match(homeHtml, /BigQuery/);
+  assert.match(homeHtml, /vault-banner/);
+  assert.match(homeHtml, /https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007/);
   assert.match(homeHtml, /Saraswati v2/);
+  assert.match(homeHtml, /Vault/);
   assert.match(homeHtml, /ChitraWan/);
+  assert.match(homeHtml, /Interview Baba/);
   assert.match(homeHtml, /Code0/);
   assert.match(homeHtml, /VINCI/);
   assert.match(homeHtml, /Cropic/);
@@ -53,6 +59,9 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, /RADOT/);
   assert.match(homeHtml, /Foldway \(Laptop Connect\)/);
   assert.match(homeHtml, /Intersectional Fairness Audits/);
+  assert.ok(homeHtml.indexOf('Saraswati v2') < homeHtml.indexOf('Intersectional Fairness Audits'));
+  assert.ok(homeHtml.indexOf('Interview Baba') < homeHtml.indexOf('Intersectional Fairness Audits'));
+  assert.ok(homeHtml.indexOf('RADOT') < homeHtml.indexOf('Intersectional Fairness Audits'));
   assert.doesNotMatch(homeHtml, /Cloud Code Editor/);
   assert.doesNotMatch(homeHtml, /Face Detection Software/);
 
@@ -72,7 +81,21 @@ test('public pages and HTMX fragments render', async () => {
   assert.equal(radotModal.status, 200);
   const radotHtml = await radotModal.text();
   assert.match(radotHtml, /<dialog class="modal"/);
-  assert.doesNotMatch(radotHtml, /github\.com/);
+  assert.match(radotHtml, /Waveshare ESP32-S3/);
+  assert.doesNotMatch(radotHtml, /prototype|github\.com/i);
+
+  const vaultModal = await fetch(`${baseUrl}/partials/project/vault`);
+  assert.equal(vaultModal.status, 200);
+  const vaultHtml = await vaultModal.text();
+  assert.match(vaultHtml, /https:\/\/vault\.sumedhnavuda\.com/);
+  assert.match(vaultHtml, /https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007/);
+  assert.match(vaultHtml, /https:\/\/github\.com\/sumedhnvda\/vault/);
+
+  const interviewModal = await fetch(`${baseUrl}/partials/project/interview-baba`);
+  assert.equal(interviewModal.status, 200);
+  const interviewHtml = await interviewModal.text();
+  assert.match(interviewHtml, /https:\/\/interview\.sumedhnavuda\.com/);
+  assert.match(interviewHtml, /https:\/\/github\.com\/sumedhnvda\/interview-baba/);
 
   const foldwayModal = await fetch(`${baseUrl}/partials/project/foldway`);
   assert.equal(foldwayModal.status, 200);

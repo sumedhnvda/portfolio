@@ -1,10 +1,10 @@
 {
   "site": {
     "pageTitle": "Sumedh Navuda — Data Science & Applied AI",
-    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions (part of NTT DATA) working with Google Cloud (GCP) and applied AI, and an M.Tech student in CSE (AI & Decision Science) at MIT Manipal.",
+    "metaDescription": "Sumedh Navuda is a Data Science Intern at Niveus Solutions (part of NTT DATA) working with Gemini and Agentic AI on Google Cloud, and an M.Tech student in CSE (AI & Decision Science) at MIT Manipal.",
     "name": "Sumedh Navuda",
     "heroEyebrow": "Data science & applied AI",
-    "tagline": "Focused on data science, applied AI, and GCP — building language models, video generation experiments, and side tools.",
+    "tagline": "Focused on data science, applied AI, and working with Gemini and Agentic AI on Google Cloud — building language models, interactive AI tools, and live ML demos.",
     "profileImage": "/assets/portrait.webp",
     "profileImageAlt": "Blue halftone portrait of Sumedh Navuda",
     "navProjects": "View work",
@@ -14,15 +14,15 @@
     "currentStudy": "M.Tech in CSE (AI & Decision Science) at MIT Manipal",
     "currentRole": "Data Science Intern at Niveus Solutions (part of NTT DATA)",
     "skillsTitle": "My toolkit",
-    "skillsSubtitle": "AI, data science, and Google Cloud tools I work with.",
+    "skillsSubtitle": "AI, data science, and Gemini & Google Cloud tools I work with.",
     "aboutTitle": "About me",
-    "aboutSubtitle": "Studying M.Tech in CSE (AI & Decision Science) at MIT Manipal and interning in Data Science at Niveus Solutions (part of NTT DATA), where much of my work runs on Google Cloud (GCP). Outside of applied AI and ML experiments, I build small Linux and Android tools for my own setup.",
+    "aboutSubtitle": "Studying M.Tech in CSE (AI & Decision Science) at MIT Manipal and interning in Data Science at Niveus Solutions (part of NTT DATA), where I work with Gemini and Agentic AI on Google Cloud.",
     "experienceTitle": "Experience",
     "educationTitle": "Education",
     "achievementsTitle": "Achievements",
     "blogsTitle": "Latest writing",
     "projectsTitle": "Selected work",
-    "projectsSubtitle": "Language models, video diffusion experiments, ML projects, and side tools I’ve built.",
+    "projectsSubtitle": "Language models, Gemini and Agentic AI apps, interactive ML platforms, and products I’ve built.",
     "projectsEyebrow": "Portfolio",
     "allProjectsLabel": "All work",
     "viewDetailsLabel": "View details",
@@ -39,6 +39,11 @@
     "githubUrl": "https://github.com/sumedhnvda",
     "linkedinUrl": "https://www.linkedin.com/in/sumedhnavuda/",
     "twitterUrl": "https://x.com/sumedhnavuda",
+    "vaultUrl": "https://vault.sumedhnavuda.com/@sumedhnavuda007",
+    "vaultEyebrow": "ML · DL · NLP · CV library",
+    "vaultHeading": "Explore my interactive ML, DL, NLP & CV projects on Vault",
+    "vaultDescription": "Run my machine learning, deep learning, NLP, and computer vision models live in the browser alongside their source code.",
+    "vaultCtaLabel": "Open @sumedhnavuda007",
     "resumeUrl": "https://drive.google.com/file/d/1p6rfVlEOkFjqtYqvWFdi5jYt8DhXG9iz/view",
     "email": "sumedhnavuda@outlook.com",
     "projectsNavLabel": "Projects",
@@ -61,16 +66,16 @@
       "icon": "/assets/pytorch.svg"
     },
     {
-      "id": "gcp",
-      "name": "Google Cloud (GCP)",
-      "category": "Cloud",
-      "icon": "/assets/googlecloud.svg"
+      "id": "gemini-agentic",
+      "name": "Gemini & Agentic AI",
+      "category": "Vertex AI · Google ADK",
+      "icon": "/assets/googlegemini.svg"
     },
     {
-      "id": "vertex-adk",
-      "name": "Vertex AI & ADK",
-      "category": "Applied & Agentic AI",
-      "icon": "/assets/googlegemini.svg"
+      "id": "gcp",
+      "name": "Google Cloud",
+      "category": "Cloud & AI Infrastructure",
+      "icon": "/assets/googlecloud.svg"
     },
     {
       "id": "bigquery",
@@ -121,12 +126,34 @@
       "category": "Language Models",
       "githubUrl": "https://github.com/sumedhnvda/saraswati-v2",
       "demoUrl": "https://tulullm.sumedhnavuda.com",
-      "details": "Tulu is written in the Kannada script and has almost no clean digital text. Saraswati v2 is a reproducible end-to-end pretraining pipeline covering 16,376 OCR’d book pages and Tulu Wikipedia, a two-round Tulu-vs-Kannada language identifier (97.7% held-out accuracy, 99.2% Tulu precision; removed 13 duplicate book scans and hidden Kannada articles), a 16k byte-fallback SentencePiece unigram tokenizer, and three Llama-style Transformers (17M, 34M, and 83M parameters) trained on 3.9M clean Tulu tokens.\n\nAt 34M parameters, v2 base reaches 2.010 bits per character (down from 2.437 for the 311M-parameter v1) with a 99% Tulu generation rate, and runs client-side in the browser via quantized ONNX at tulullm.sumedhnavuda.com."
+      "details": "Tulu is written in the Kannada script and has very little clean digital text. Saraswati v2 is a reproducible end-to-end pretraining pipeline covering 16,376 OCR’d book pages and Tulu Wikipedia, a two-round Tulu-vs-Kannada language identifier (97.7% held-out accuracy, 99.2% Tulu precision), a 16k byte-fallback SentencePiece unigram tokenizer, and three Llama-style Transformers (17M, 34M, and 83M parameters) trained on 3.9M clean Tulu tokens.\n\nAt 34M parameters, v2 base reaches 2.010 bits per character (down from 2.437 for the 311M-parameter v1) with a 99% Tulu generation rate, and runs client-side in the browser via quantized ONNX at tulullm.sumedhnavuda.com."
+    },
+    {
+      "id": "vault",
+      "title": "Vault",
+      "description": "Platform that turns Python scripts, notebooks, and ML models into live interactive web demos — and hosts my own ML, DL, NLP, and CV project library.",
+      "image": "/assets/vault-preview.webp",
+      "cover": "/assets/vault-cover.webp",
+      "technologies": [
+        "Gemini API",
+        "Python",
+        "React",
+        "Flask",
+        "Linux Sandbox",
+        "PyTorch"
+      ],
+      "category": "Applied AI",
+      "githubUrl": "https://github.com/sumedhnvda/vault",
+      "demoUrl": "https://vault.sumedhnavuda.com",
+      "demoLabel": "Open Vault",
+      "secondaryUrl": "https://vault.sumedhnavuda.com/@sumedhnavuda007",
+      "secondaryLabel": "My ML & AI Vault",
+      "details": "Vault turns Python scripts, Jupyter notebooks, and machine learning models into interactive web demos anyone can run directly in the browser, with syntax-highlighted source code and notebook outputs one click away.\n\nUpload a script, notebook, archive, or public Colab link and Vault uses Gemini to generate a custom interface — sliders, menus, photo uploads, drawing canvases, and before/after vision sliders — backed by an isolated Python runtime with on-demand model weights from Hugging Face, Google Drive, or GitHub. You can also explore my own ML, DL, NLP, and CV projects live on my Vault profile."
     },
     {
       "id": "chitrawan",
       "title": "ChitraWan",
-      "description": "Learning experiment fine-tuning a Wan 2.1 (1.3B) video diffusion LoRA on curated Indian cinema shots, paired with a multi-shot director pipeline and live A100 studio.",
+      "description": "Fine-tuned Wan 2.1 (1.3B) video diffusion LoRA trained on curated Indian cinema shots, paired with a multi-shot director pipeline and interactive A100 studio.",
       "image": "/assets/chitrawan-frames.webp",
       "cover": "/assets/chitrawan-cover.webp",
       "technologies": [
@@ -139,25 +166,25 @@
       "category": "Video Generation",
       "githubUrl": "",
       "demoUrl": "https://filmmaker.sumedhnavuda.com",
-      "details": "A hands-on learning experiment to see how video diffusion models work under the hood. Audited 43 local films down to 17 clean HD and 4K Indian movies, built an automated shot-filtering pipeline (rejecting hard cuts, letterbox bars, static shots, and subtitle burns) to extract 139 cut-free clips, and auto-captioned them on a 4 GB laptop GPU.\n\nFine-tuned a Wan 2.1 (1.3B) LoRA on cloud GPUs for under $2 and built a multi-shot director pipeline using reference frames and color matching to hold visual continuity across a sequence, hosted with an interactive walkthrough and live A100 studio at filmmaker.sumedhnavuda.com."
+      "details": "An end-to-end video diffusion pipeline trained on curated Indian cinema. Audited 43 films down to 17 clean HD and 4K titles, built an automated shot-filtering pipeline (rejecting hard cuts, letterbox bars, static frames, and subtitles) to extract 139 cut-free clips, and captioned them for LoRA training.\n\nFine-tuned a Wan 2.1 (1.3B) LoRA and paired it with a multi-shot director pipeline using reference frames and color matching to preserve visual continuity across scenes, hosted with an interactive walkthrough and live A100 studio at filmmaker.sumedhnavuda.com."
     },
     {
-      "id": "intersectional-fairness-audits",
-      "title": "Intersectional Fairness Audits",
-      "description": "Study on when hierarchical Bayesian pooling masks small-group disparities and makes intersectional fairness audits falsely reassuring.",
-      "image": "/assets/fairness-figure.png",
-      "cover": "/assets/fairness-cover.webp",
+      "id": "interview-baba",
+      "title": "Interview Baba",
+      "description": "AI interview preparation and live two-way voice mock interview platform powered by Gemini Live, with personalized study guides, coding rounds, and screen coaching.",
+      "image": "/assets/interviewbaba-preview.webp",
+      "cover": "/assets/interviewbaba-cover.webp",
       "technologies": [
-        "Python",
-        "Bayesian Statistics",
-        "Graphical Models",
-        "NumPy",
-        "SciPy"
+        "Gemini Live",
+        "Gemini API",
+        "React",
+        "TypeScript",
+        "Node.js"
       ],
-      "category": "ML Research",
-      "githubUrl": "https://github.com/sumedhnvda/ict5143-p8-fairness-audits",
-      "demoUrl": "",
-      "details": "Joint capstone study (with Aldino) across 36 race × sex × disability intersections in US Census ACS PUMS data (138,554 people in California; 98,928 in Texas) using an augmented naive-Bayes graphical model with exact variable elimination.\n\nShowed that 116/116 California and 27/27 Texas pooled validation-time fairness claims failed on held-out test data, and that a design-matched ε-contamination audit with held-out certification improves out-of-sample audit score by ΔJ = +0.279 [0.235, 0.322] over established baselines on fresh Texas worlds."
+      "category": "Applied AI",
+      "githubUrl": "https://github.com/sumedhnvda/interview-baba",
+      "demoUrl": "https://interview.sumedhnavuda.com",
+      "details": "Interview Baba builds a role-specific study plan from your target role, experience level, resume, and optional reference links — using Gemini with Google Search and URL context to create structured lessons, practice drills, and project talking points.\n\nRun live two-way voice mock interviews with Maya over Gemini Live, solve timed exercises in a built-in sandboxed JS/TS editor or your own IDE with optional Gemini screen coaching, and export a structured post-interview review at interview.sumedhnavuda.com."
     },
     {
       "id": "code0",
@@ -176,43 +203,25 @@
       "category": "Applied AI",
       "githubUrl": "https://github.com/sumedhnvda/cloudcodeeditor",
       "demoUrl": "https://code.sumedhnavuda.com",
-      "details": "A zero-backend, browser-native AI IDE that runs JavaScript/TypeScript (Node.js via WebContainers), Python 3.12 (Pyodide WASM), SQLite, Ruby, PHP, and Lua directly inside the browser with live preview and an interactive terminal.\n\nAlso supports connecting to your own Linux machine over SSH for full native compilers, and includes a bring-your-own-key multi-provider AI coding agent (OpenAI, Claude, Gemini, OpenRouter, or Ollama) with live model discovery, Agent Mode, and Mentor Mode at code.sumedhnavuda.com."
+      "details": "A zero-backend, browser-native AI IDE that runs JavaScript/TypeScript (Node.js via WebContainers), Python 3.12 (Pyodide WASM), SQLite, Ruby, PHP, and Lua directly inside the browser with live preview and an interactive terminal.\n\nSupports connecting to your own Linux machine over SSH for native compilers, and includes a bring-your-own-key multi-provider AI coding agent (OpenAI, Claude, Gemini, OpenRouter, or Ollama) with live model discovery, Agent Mode, and Mentor Mode at code.sumedhnavuda.com."
     },
     {
-      "id": "vinci",
-      "title": "VINCI",
-      "description": "Hackathon AI image colorization platform rebuilt to run custom fused PyTorch autoencoders directly in the browser via ONNX Runtime WASM, with color palette analysis and editing tools.",
-      "image": "/assets/vinci-cover.webp",
-      "cover": "/assets/vinci-cover.webp",
+      "id": "radot",
+      "title": "RADOT",
+      "description": "A minimalist motorcycle handlebar navigation display running live on a Waveshare ESP32-S3 board, paired with an Android companion app for distraction-free riding.",
+      "image": "/assets/radot-sim.png",
+      "cover": "/assets/radot-cover.webp",
       "technologies": [
-        "PyTorch",
-        "ONNX Runtime Web",
-        "CIE Lab",
-        "FastAPI",
-        "React"
+        "Live Product",
+        "Waveshare ESP32-S3",
+        "Android",
+        "Bluetooth LE",
+        "3D Printing"
       ],
-      "category": "Applied AI",
-      "githubUrl": "https://github.com/sumedhnvda/Hackmitton-Mysore",
-      "demoUrl": "https://vinci-colorizer.vercel.app",
-      "details": "Originally built for the Hackmitton 2.0 Mysore hackathon and later optimized into a fast browser-native web app. Exports two Conv+BN-fused PyTorch autoencoder checkpoints (50-epoch standard and 296-epoch refined, 3.68 MB each) to ONNX running client-side via WASM SIMD with zero external backend required.\n\nPreserves full-resolution L* luminance in CIE Lab space to keep output images sharp, and pairs AI colorization with 5-color palette analysis, sRGB scoring, tone curves, 2×/4×/8× enhancement, and interactive before/after comparison."
-    },
-    {
-      "id": "cropic",
-      "title": "Cropic",
-      "description": "Smart farming assistant built at the GM University Hackathon — 6-month ML price forecasting across 23 crops, BYOK Gemini crop & soil guidance, and local farmer community rooms.",
-      "image": "/assets/cropic-cover.webp",
-      "cover": "/assets/cropic-cover.webp",
-      "technologies": [
-        "FastAPI",
-        "React",
-        "Gemini (BYOK)",
-        "scikit-learn",
-        "MongoDB Atlas"
-      ],
-      "category": "Applied AI",
-      "githubUrl": "https://github.com/sumedhnvda/GM-uni",
-      "demoUrl": "https://cropic.sumedhnavuda.com",
-      "details": "Built for the GM University Hackathon to help Indian farmers combine crop market forecasts with practical agricultural guidance. Serves 6-month ML price predictions across 23 crops alongside weather insights, BYOK Gemini crop analysis and AI assistant chats, and city/district farmer community rooms with AI moderation.\n\nDeployed across Vercel serverless FastAPI and React with MongoDB Atlas persistence at cropic.sumedhnavuda.com."
+      "category": "Side Projects",
+      "githubUrl": "",
+      "demoUrl": "",
+      "details": "A minimalist motorcycle handlebar navigation display built and running live on a round Waveshare ESP32-S3 display board, paired with an Android companion app for everyday distraction-free riding.\n\nShare any destination or multi-stop trip from Google Maps straight to the app, lock your phone, and ride: the companion app streams compact vector road packages and route guidance over Bluetooth LE so the handlebar screen renders a live heading-up map, next turn, distance, and ETA inside a custom removable 3D-printed mount."
     },
     {
       "id": "conway",
@@ -230,12 +239,12 @@
       "category": "Side Projects",
       "githubUrl": "https://github.com/sumedhnvda/conway",
       "demoUrl": "https://conway.sumedhnavuda.com",
-      "details": "Built as a simple everyday alternative to iPhone Mirroring for Linux and Android. Pair your phone once over local Wi-Fi or USB and use it directly from a resizable Linux window with your mouse, keyboard, and laptop speakers while the phone screen stays off.\n\nEverything stays on your local network with no account or cloud server, and an optional Android companion adds notifications, quick replies, and call alerts — also letting desktop AI agents see and interact with your phone window."
+      "details": "A clean everyday alternative to iPhone Mirroring for Linux and Android. Pair your phone once over local Wi-Fi or USB and use it directly from a resizable Linux window with your mouse, keyboard, and laptop speakers while the phone screen stays off.\n\nEverything stays on your local network with no account or cloud server, and an optional Android companion adds notifications, quick replies, and call alerts — also letting desktop AI agents see and interact with your phone window."
     },
     {
       "id": "foldway",
       "title": "Foldway (Laptop Connect)",
-      "description": "A personal tool to browse, stream, transfer, and back up files between Linux and Android over a private Tailscale network.",
+      "description": "Browse, stream, transfer, and back up files between Linux and Android over a private Tailscale network without third-party cloud storage.",
       "image": "/assets/foldway-desktop.png",
       "cover": "/assets/foldway-cover.webp",
       "technologies": [
@@ -247,25 +256,61 @@
       "category": "Side Projects",
       "githubUrl": "https://github.com/sumedhnvda/laptop-connect",
       "demoUrl": "https://foldway.sumedhnavuda.com",
-      "details": "A side project built to access my Linux desktop files cleanly from Android over a private Tailscale network without third-party cloud storage. Supports file previews, media streaming, resumable transfers, and scheduled one-way backups.\n\nUses six-digit pairing approval, scoped folder permissions, and no shell access, backed by automated browser tests."
+      "details": "A cross-device tool for accessing Linux desktop files cleanly from Android over a private Tailscale network without third-party cloud storage. Supports file previews, media streaming, resumable transfers, and scheduled one-way backups.\n\nUses six-digit pairing approval and scoped folder permissions so your files stay private on your own network."
     },
     {
-      "id": "radot",
-      "title": "RADOT",
-      "description": "A minimalist motorcycle handlebar navigation display I’m prototyping — a compact screen paired with an Android companion app for distraction-free riding.",
-      "image": "/assets/radot-sim.png",
-      "cover": "/assets/radot-cover.webp",
+      "id": "vinci",
+      "title": "VINCI",
+      "description": "Browser-native AI image colorization studio running PyTorch autoencoders client-side via ONNX Runtime Web, with palette analysis and tone-curve editing.",
+      "image": "/assets/vinci-cover.webp",
+      "cover": "/assets/vinci-cover.webp",
       "technologies": [
-        "Product Prototype",
-        "ESP32-S3",
-        "Android",
-        "Bluetooth LE",
-        "3D Printing"
+        "PyTorch",
+        "ONNX Runtime Web",
+        "CIE Lab",
+        "FastAPI",
+        "React"
       ],
-      "category": "Side Projects",
-      "githubUrl": "",
+      "category": "Applied AI",
+      "githubUrl": "https://github.com/sumedhnvda/Hackmitton-Mysore",
+      "demoUrl": "https://vinci-colorizer.vercel.app",
+      "details": "An AI image colorization web app originally built at Hackmitton 2.0 Mysore and rebuilt to run PyTorch autoencoder models directly in the browser via ONNX Runtime WebAssembly with zero external backend required.\n\nPreserves full-resolution L* luminance in CIE Lab space to keep output images sharp, and pairs neural colorization with 5-color palette analysis, sRGB scoring, tone curves, resolution enhancement, and interactive before/after comparison."
+    },
+    {
+      "id": "cropic",
+      "title": "Cropic",
+      "description": "Smart farming assistant combining 6-month ML price forecasting across 23 crops with Gemini crop and soil guidance and local farmer community rooms.",
+      "image": "/assets/cropic-cover.webp",
+      "cover": "/assets/cropic-cover.webp",
+      "technologies": [
+        "FastAPI",
+        "React",
+        "Gemini (BYOK)",
+        "scikit-learn",
+        "MongoDB Atlas"
+      ],
+      "category": "Applied AI",
+      "githubUrl": "https://github.com/sumedhnvda/GM-uni",
+      "demoUrl": "https://cropic.sumedhnavuda.com",
+      "details": "Built at the GM University Hackathon to help Indian farmers combine crop market forecasts with practical agricultural guidance. Serves 6-month ML price predictions across 23 crops alongside weather insights, BYOK Gemini crop analysis and AI assistant chats, and city/district farmer community rooms with AI moderation.\n\nDeployed across Vercel serverless FastAPI and React with MongoDB Atlas persistence at cropic.sumedhnavuda.com."
+    },
+    {
+      "id": "intersectional-fairness-audits",
+      "title": "Intersectional Fairness Audits",
+      "description": "Study on when hierarchical Bayesian pooling masks small-group disparities and makes intersectional fairness audits falsely reassuring.",
+      "image": "/assets/fairness-figure.png",
+      "cover": "/assets/fairness-cover.webp",
+      "technologies": [
+        "Python",
+        "Bayesian Statistics",
+        "Graphical Models",
+        "NumPy",
+        "SciPy"
+      ],
+      "category": "ML Research",
+      "githubUrl": "https://github.com/sumedhnvda/ict5143-p8-fairness-audits",
       "demoUrl": "",
-      "details": "A personal hardware product prototype I’m building for distraction-free motorcycle navigation. Pairs a compact handlebar display over Bluetooth LE with an Android companion app that handles GPS, turn-by-turn directions, and route map tiles.\n\nTested through an offline desktop ride simulator across round and rectangular display layouts (previewed above), along with a custom removable 3D-printed handlebar mount. Source code is private."
+      "details": "Joint capstone study (with Aldino) across 36 race × sex × disability intersections in US Census ACS PUMS data (138,554 people in California; 98,928 in Texas) using an augmented naive-Bayes graphical model with exact variable elimination.\n\nShowed that 116/116 California and 27/27 Texas pooled validation-time fairness claims failed on held-out test data, and that a design-matched ε-contamination audit with held-out certification improves out-of-sample audit score by ΔJ = +0.279 [0.235, 0.322] over established baselines on fresh Texas worlds."
     }
   ],
   "experience": [
@@ -274,13 +319,14 @@
       "company": "Niveus Solutions (part of NTT DATA)",
       "role": "Data Science Intern",
       "period": "2026 – Present",
-      "description": "Working on data science, applied AI, and agentic AI workflows on Google Cloud (GCP).",
+      "description": "Working on data science, applied AI, and Gemini-powered agentic AI workflows on Google Cloud.",
       "achievements": [
-        "Building and evaluating applied AI and agentic workflows on Google Cloud (GCP), Vertex AI, and Google ADK",
+        "Building and evaluating Gemini and agentic AI workflows on Google Cloud, Vertex AI, and Google ADK",
         "Designing automated agent evaluation flows and data pipelines across cloud analytics projects"
       ],
       "technologies": [
-        "Google Cloud (GCP)",
+        "Gemini",
+        "Google Cloud",
         "Vertex AI",
         "Google ADK",
         "BigQuery",
