@@ -21,7 +21,7 @@ const collectionSchemas = {
       ['image', 'Project image', 'image'], ['cover', 'Optional cover image URL or /assets path', 'urltext'], ['category', 'Category', 'text', true],
       ['technologies', 'Technologies (one per line)', 'list'], ['githubUrl', 'GitHub URL', 'urltext'],
       ['demoUrl', 'Demo URL', 'urltext'], ['demoLabel', 'Optional demo button label', 'text'],
-      ['secondaryUrl', 'Optional secondary URL', 'urltext'], ['secondaryLabel', 'Optional secondary button label', 'text']
+      ['directUrl', 'Optional direct card link URL', 'urltext']
     ]
   },
   experience: {
@@ -307,16 +307,24 @@ function categoryLabel(value) {
 }
 
 function projectCard(project, site) {
-  return `<article class="project-card">
-    <button class="project-open" type="button" aria-haspopup="dialog" hx-get="/partials/project/${encodeURIComponent(project.id)}" hx-target="#modal-root">
-      <span class="project-image"><img src="${safeUrl(project.cover || project.image)}" alt="" loading="lazy" width="1536" height="1024"></span>
+  const inner = `<span class="project-image"><img src="${safeUrl(project.cover || project.image)}" alt="" loading="lazy" width="1536" height="1024"></span>
       <span class="project-copy">
         <span class="project-category">${escapeHtml(categoryLabel(project.category))}</span>
         <strong>${escapeHtml(project.title)}</strong>
         ${icon('external')}
       </span>
       <span class="project-description">${escapeHtml(project.description)}</span>
-      <span class="sr-only">${escapeHtml(site.viewDetailsLabel)}</span>
+      <span class="sr-only">${escapeHtml(project.directUrl ? site.liveDemoLabel : site.viewDetailsLabel)}</span>`;
+  if (project.directUrl) {
+    return `<article class="project-card">
+    <a class="project-open" href="${safeUrl(project.directUrl)}" target="_blank" rel="noreferrer">
+      ${inner}
+    </a>
+  </article>`;
+  }
+  return `<article class="project-card">
+    <button class="project-open" type="button" aria-haspopup="dialog" hx-get="/partials/project/${encodeURIComponent(project.id)}" hx-target="#modal-root">
+      ${inner}
     </button>
   </article>`;
 }
@@ -360,7 +368,6 @@ function modal(title, body) {
 function projectModal(project, site) {
   const actions = [
     project.demoUrl ? `<a class="button" href="${safeUrl(project.demoUrl)}" target="_blank" rel="noreferrer">${escapeHtml(project.demoLabel || site.liveDemoLabel)} ${icon('arrow')}</a>` : '',
-    project.secondaryUrl ? `<a class="button button-quiet" href="${safeUrl(project.secondaryUrl)}" target="_blank" rel="noreferrer">${escapeHtml(project.secondaryLabel || 'Explore more')} ${icon('arrow')}</a>` : '',
     project.githubUrl ? `<a class="button button-quiet" href="${safeUrl(project.githubUrl)}" target="_blank" rel="noreferrer">${escapeHtml(site.viewCodeLabel)} ${icon('arrow')}</a>` : ''
   ].filter(Boolean).join('');
   return modal(project.title, `<img class="modal-project-image" src="${safeUrl(project.image)}" alt=""><p class="modal-lead">${escapeHtml(project.details)}</p><h3>${escapeHtml(site.technologiesLabel)}</h3>${tags(project.technologies)}${actions ? `<div class="modal-actions">${actions}</div>` : ''}`);

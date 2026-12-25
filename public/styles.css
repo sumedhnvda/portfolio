@@ -296,7 +296,7 @@ img { display: block; max-width: 100%; }
 .filter:hover { color: var(--blue); border-color: var(--blue); }
 .filter[aria-current] { background: var(--blue); border-color: var(--blue); color: white; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 52px 2.4vw; }
-.project-open { text-align: left; width: 100%; }
+.project-open { display: block; text-align: left; width: 100%; }
 .project-image {
   display: block;
   overflow: hidden;

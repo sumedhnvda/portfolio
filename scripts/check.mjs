@@ -17,6 +17,7 @@ const required = [
   'src/public/huggingface.svg',
   'src/public/saraswati-cover.webp',
   'src/public/saraswati-ocr.png',
+  'src/public/ml-vault-cover.webp',
   'src/public/vault-cover.webp',
   'src/public/vault-preview.webp',
   'src/public/chitrawan-cover.webp',

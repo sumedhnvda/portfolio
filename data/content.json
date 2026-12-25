@@ -125,9 +125,28 @@
       "details": "Tulu is written in the Kannada script and has very little clean digital text. Saraswati v2 is a reproducible end-to-end pretraining pipeline covering 16,376 OCR’d book pages and Tulu Wikipedia, a two-round Tulu-vs-Kannada language identifier (97.7% held-out accuracy, 99.2% Tulu precision), a 16k byte-fallback SentencePiece unigram tokenizer, and three Llama-style Transformers (17M, 34M, and 83M parameters) trained on 3.9M clean Tulu tokens.\n\nAt 34M parameters, v2 base reaches 2.010 bits per character (down from 2.437 for the 311M-parameter v1) with a 99% Tulu generation rate, and runs client-side in the browser via quantized ONNX at tulullm.sumedhnavuda.com."
     },
     {
+      "id": "ml-nlp-vision-vault",
+      "title": "ML, DL, NLP & CV Projects",
+      "description": "Interactive collection of my machine learning, deep learning, NLP, and computer vision projects — run models live in the browser alongside their source code.",
+      "image": "/assets/ml-vault-cover.webp",
+      "cover": "/assets/ml-vault-cover.webp",
+      "technologies": [
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "Computer Vision",
+        "PyTorch"
+      ],
+      "category": "Applied AI",
+      "githubUrl": "",
+      "demoUrl": "https://vault.sumedhnavuda.com/@sumedhnavuda007",
+      "directUrl": "https://vault.sumedhnavuda.com/@sumedhnavuda007",
+      "details": "Explore and run my machine learning, deep learning, natural language processing, and computer vision projects interactively on Vault."
+    },
+    {
       "id": "vault",
       "title": "Vault",
-      "description": "Platform that turns Python scripts, notebooks, and ML models into live interactive web demos — and hosts my own ML, DL, NLP, and CV project library.",
+      "description": "Platform that turns Python scripts, notebooks, and ML models into live interactive web demos with Gemini-generated interfaces and isolated execution.",
       "image": "/assets/vault-preview.webp",
       "cover": "/assets/vault-cover.webp",
       "technologies": [
@@ -141,28 +160,8 @@
       "category": "Applied AI",
       "githubUrl": "https://github.com/sumedhnvda/vault",
       "demoUrl": "https://vault.sumedhnavuda.com",
-      "demoLabel": "Open Vault",
-      "secondaryUrl": "https://vault.sumedhnavuda.com/@sumedhnavuda007",
-      "secondaryLabel": "My ML & AI Vault",
-      "details": "Vault turns Python scripts, Jupyter notebooks, and machine learning models into interactive web demos anyone can run directly in the browser, with syntax-highlighted source code and notebook outputs one click away.\n\nUpload a script, notebook, archive, or public Colab link and Vault uses Gemini to generate a custom interface — sliders, menus, photo uploads, drawing canvases, and before/after vision sliders — backed by an isolated Python runtime with on-demand model weights from Hugging Face, Google Drive, or GitHub. You can also explore my own ML, DL, NLP, and CV projects live on my Vault profile."
-    },
-    {
-      "id": "chitrawan",
-      "title": "ChitraWan",
-      "description": "Fine-tuned Wan 2.1 (1.3B) video diffusion LoRA trained on curated Indian cinema shots, paired with a multi-shot director pipeline and interactive A100 studio.",
-      "image": "/assets/chitrawan-frames.webp",
-      "cover": "/assets/chitrawan-cover.webp",
-      "technologies": [
-        "Wan 2.1 LoRA",
-        "Video Diffusion",
-        "PyTorch",
-        "Modal A100",
-        "FFmpeg"
-      ],
-      "category": "Video Generation",
-      "githubUrl": "",
-      "demoUrl": "https://filmmaker.sumedhnavuda.com",
-      "details": "An end-to-end video diffusion pipeline trained on curated Indian cinema. Audited 43 films down to 17 clean HD and 4K titles, built an automated shot-filtering pipeline (rejecting hard cuts, letterbox bars, static frames, and subtitles) to extract 139 cut-free clips, and captioned them for LoRA training.\n\nFine-tuned a Wan 2.1 (1.3B) LoRA and paired it with a multi-shot director pipeline using reference frames and color matching to preserve visual continuity across scenes, hosted with an interactive walkthrough and live A100 studio at filmmaker.sumedhnavuda.com."
+      "demoLabel": "Live demo",
+      "details": "Vault turns Python scripts, Jupyter notebooks, and machine learning models into interactive web demos anyone can run directly in the browser, with syntax-highlighted source code and notebook outputs one click away.\n\nUpload a script, notebook, archive, or public Colab link and Vault uses Gemini to generate a custom interface — sliders, menus, photo uploads, drawing canvases, and before/after vision sliders — backed by an isolated Python runtime with on-demand model weights from Hugging Face, Google Drive, or GitHub."
     },
     {
       "id": "interview-baba",
@@ -181,6 +180,24 @@
       "githubUrl": "https://github.com/sumedhnvda/interview-baba",
       "demoUrl": "https://interview.sumedhnavuda.com",
       "details": "Interview Baba builds a role-specific study plan from your target role, experience level, resume, and optional reference links — using Gemini with Google Search and URL context to create structured lessons, practice drills, and project talking points.\n\nRun live two-way voice mock interviews with Maya over Gemini Live, solve timed exercises in a built-in sandboxed JS/TS editor or your own IDE with optional Gemini screen coaching, and export a structured post-interview review at interview.sumedhnavuda.com."
+    },
+    {
+      "id": "chitrawan",
+      "title": "ChitraWan",
+      "description": "Fine-tuned Wan 2.1 (1.3B) video diffusion LoRA trained on curated Indian cinema shots, paired with a multi-shot director pipeline and interactive A100 studio.",
+      "image": "/assets/chitrawan-frames.webp",
+      "cover": "/assets/chitrawan-cover.webp",
+      "technologies": [
+        "Wan 2.1 LoRA",
+        "Video Diffusion",
+        "PyTorch",
+        "Modal A100",
+        "FFmpeg"
+      ],
+      "category": "Video Generation",
+      "githubUrl": "",
+      "demoUrl": "https://filmmaker.sumedhnavuda.com",
+      "details": "An end-to-end video diffusion pipeline trained on curated Indian cinema. Audited 43 films down to 17 clean HD and 4K titles, built an automated shot-filtering pipeline (rejecting hard cuts, letterbox bars, static frames, and subtitles) to extract 139 cut-free clips, and captioned them for LoRA training.\n\nFine-tuned a Wan 2.1 (1.3B) LoRA and paired it with a multi-shot director pipeline using reference frames and color matching to preserve visual continuity across scenes, hosted with an interactive walkthrough and live A100 studio at filmmaker.sumedhnavuda.com."
     },
     {
       "id": "code0",

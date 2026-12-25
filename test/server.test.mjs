@@ -51,6 +51,8 @@ test('public pages and HTMX fragments render', async () => {
   assert.match(homeHtml, />Resume /);
   assert.match(homeHtml, /https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007/);
   assert.match(homeHtml, /Saraswati v2/);
+  assert.match(homeHtml, /ML, DL, NLP &amp; CV Projects/);
+  assert.match(homeHtml, /<a class="project-open" href="https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007"/);
   assert.match(homeHtml, /Vault/);
   assert.match(homeHtml, /ChitraWan/);
   assert.match(homeHtml, /Interview Baba/);
@@ -89,8 +91,8 @@ test('public pages and HTMX fragments render', async () => {
   const vaultModal = await fetch(`${baseUrl}/partials/project/vault`);
   assert.equal(vaultModal.status, 200);
   const vaultHtml = await vaultModal.text();
-  assert.match(vaultHtml, /https:\/\/vault\.sumedhnavuda\.com/);
-  assert.match(vaultHtml, /https:\/\/vault\.sumedhnavuda\.com\/@sumedhnavuda007/);
+  assert.match(vaultHtml, /https:\/\/vault\.sumedhnavuda\.com"/);
+  assert.doesNotMatch(vaultHtml, /@sumedhnavuda007/);
   assert.match(vaultHtml, /https:\/\/github\.com\/sumedhnvda\/vault/);
 
   const interviewModal = await fetch(`${baseUrl}/partials/project/interview-baba`);
@@ -232,11 +234,15 @@ test('homepage navigation, artwork and local fonts resolve', async () => {
     assert.ok(html.includes(`id="${section}"`));
   }
   const { site, projects } = JSON.parse(await readFile(testContent, 'utf8'));
-  for (const { id, cover, image } of projects) {
-    assert.ok(html.includes(`hx-get="/partials/project/${id}"`));
+  for (const { id, cover, image, directUrl } of projects) {
+    if (directUrl) {
+      assert.ok(html.includes(`href="${directUrl}"`));
+    } else {
+      assert.ok(html.includes(`hx-get="/partials/project/${id}"`));
+      const details = await (await fetch(`${baseUrl}/partials/project/${id}`)).text();
+      assert.ok(details.includes(`src="${image}"`));
+    }
     assert.ok(html.includes(`src="${cover || image}"`));
-    const details = await (await fetch(`${baseUrl}/partials/project/${id}`)).text();
-    assert.ok(details.includes(`src="${image}"`));
   }
   assert.ok(html.includes(`src="${site.profileImage}"`));
   const assets = new Set([...html.matchAll(/(?:src|href)="(\/assets\/[^"]+)"/g)].map(match => match[1]));
